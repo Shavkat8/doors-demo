@@ -1,0 +1,38 @@
+1:"$Sreact.fragment"
+2:"/doors-demo/site/_next/static/chunks/3h2wkp7-qbt46.js"
+3:I[2971,["$2"],"Header"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:"/doors-demo/site/_next/static/chunks/1t8jvih9lxk15.js"
+7:I[22016,["$2","$6"],""]
+15:"ViewportBoundary"
+16:I[97367,["$2"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$2"],"$17"]
+19:"$Sreact.suspense"
+:HL["/doors-demo/site/_next/static/chunks/0a5jxnqm7tmab.css","style"]
+9:X
+c:X
+c:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"wrap","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"Дверь Скандинавия 3 ПГ\",\"category\":\"Межкомнатные двери\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"RUB\",\"price\":10700,\"availability\":\"https://schema.org/InStock\"}}"}}],"$L10","$L11"]}],["$L12"],"$L13"]}],"p":"$@14","v":null,"s":"$9"}}]]
+d:[["children",{"s":{"n":"slug","t":"d","k":"skandinaviya-3-pg","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@e","v":"$c","s":"$9"},"c":"$Qf"}]]
+a:[["children",{"s":"model","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/doors-demo/site/_next/static/chunks/0a5jxnqm7tmab.css","precedence":"next"}],["$","script","script-0",{"src":"/doors-demo/site/_next/static/chunks/3h2wkp7-qbt46.js","async":true}]],["$","html",null,{"lang":"ru","className":"ByxvFG_variable","children":["$","body",null,{"children":[["$","$L3",null,{}],["$","main",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","footer",null,{"className":"ftr","children":["$","div",null,{"className":"wrap ftr-in","children":[["$","div",null,{"children":[["$","svg",null,{"viewBox":"0 0 300 64","className":"logo","role":"img","aria-label":"Интерьер-Двери","children":[["$","rect",null,{"width":"300","height":"64","fill":"#000"}],["$","path",null,{"d":"M0 0H200L178 40H0Z","fill":"var(--brand)"}],["$","text",null,{"x":"150","y":"31","textAnchor":"middle","fill":"#fff","fontFamily":"Arial, Helvetica, sans-serif","fontWeight":"900","fontStyle":"italic","fontSize":"27","children":"Интерьер-Двери"}],["$","text",null,{"x":"236","y":"55","textAnchor":"end","fill":"#fff","fontFamily":"Arial, Helvetica, sans-serif","fontWeight":"700","fontStyle":"italic","fontSize":"9.5","letterSpacing":"2.4","children":"межкомнатные и входные двери"}]]}],["$","p",null,{"className":"muted","children":"Межкомнатные и входные двери в Ульяновске. Расчёт комплекта онлайн, замер, доставка, установка."}]]}],[["$","div","oktyabrskaya",{"children":[["$","div",null,{"className":"ftr-h","children":["Салон «","Октябрьская","»"]}],["$","p",null,{"children":["ул. Октябрьская, 22г, корпус 1, 3 этаж",["$","br",null,{}],"бутик «Экспресс-Дорс»"]}]]}],["$","div","stroygrad",{"children":[["$","div",null,{"className":"ftr-h","children":["Салон «","Стройград","»"]}],["$","p",null,{"children":["Ульяновский проспект, 24, ТЦ «Стройград»",["$","br",null,{}],"бутик 85"]}]]}]],["$","div",null,{"children":[["$","div",null,{"className":"ftr-h","children":"Связаться"}],["$","p",null,{"children":[["$","a",null,{"href":"tel:+70000000000","children":"+7 (000) 000-00-00"}],["$","br",null,{}],["$","a",null,{"href":"https://t.me/","children":"Telegram"}]," · ",["$","a",null,{"href":"https://wa.me/","children":"WhatsApp"}]," · ",["$","a",null,{"href":"https://max.ru/","children":"MAX"}]," · ",["$","a",null,{"href":"https://vk.ru/club243929823","children":"ВКонтакте"}]]}],["$","p",null,{"children":["$","$L7",null,{"href":"/politika","children":"Политика обработки персональных данных"}]}]]}]]}]}],["$","nav",null,{"className":"mbar","children":[["$","$L7",null,{"href":"/katalog","children":"Каталог"}],["$","$L7",null,{"href":"/korzina","children":"Расчёт"}],["$","a",null,{"href":"tel:+70000000000","children":"Позвонить"}],["$","a",null,{"href":"https://t.me/","children":"Написать"}]]}]]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#74131e"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Дверь Скандинавия 3 ПГ — купить в Ульяновске, цена комплекта от 18 730 ₽ — Интерьер-Двери, Ульяновск"}],["$","meta","1",{"name":"description","content":"Межкомнатные дверь Скандинавия 3 ПГ, ПВХ. Расчёт комплекта с коробкой, наличниками, доборами и установкой онлайн. Бесплатный замер."}],["$","link","2",{"rel":"icon","href":"/doors-demo/site/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],"$L1a"]}]}],null]}],"$L1b"]}],"p":"$@1c","v":null,"s":"$9"}},"u":"$@1d","b":"sNerNCJzimY4NxFg9t7U-"}
+1e:I[30719,["$2","$6"],"Configurator"]
+1f:I[97367,["$2"],"OutletBoundary"]
+21:I[27201,["$2"],"IconMark"]
+10:["$","div",null,{"className":"crumbs","children":[["$","$L7",null,{"href":"/","children":"Главная"}]," / ",["$","$L7",null,{"href":"/katalog","children":"Каталог"}]," / ",["$","$L7",null,{"href":"/katalog?cat=Межкомнатные","children":"Межкомнатные"}]," / ","Скандинавия 3 ПГ"]}]
+11:["$","$L1e",null,{"slug":"skandinaviya-3-pg"}]
+12:["$","script","script-0",{"src":"/doors-demo/site/_next/static/chunks/1t8jvih9lxk15.js","async":true}]
+13:["$","$L1f",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@20"}]}]
+1a:["$","$L21","3",{}]
+1b:["$","meta",null,{"name":"next-size-adjust","content":""}]
+9:300
+20:null
+1d:true
+9:C
+e:"$undefined"
+b:"$undefined"
+8:"$undefined"
+1c:"$undefined"
+14:"$undefined"
