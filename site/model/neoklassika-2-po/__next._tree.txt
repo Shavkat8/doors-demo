@@ -6,4 +6,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"neoklassika-2-po","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"model","h":96,"c":"$Q2"}]]
-0:{"b":"-9YzP8z1b0_KtR5-XfXc2","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"eDiLfyXlJOHfpflbIMwgt","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
