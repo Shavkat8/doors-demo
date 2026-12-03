@@ -1,7 +1,7 @@
-:HL["/doors-demo/site/_next/static/chunks/0a5jxnqm7tmab.css","style"]
+:HL["/doors-demo/site/_next/static/chunks/29vhn79a-v4jk.css","style"]
 :HL["/doors-demo/site/_next/static/media/276a8f4fe816cb6b-s.p.2v2sz4qlut9s1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/doors-demo/site/_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"liniya-2-po","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"model","h":96,"c":"$Q2"}]]
-0:{"b":"RGeo0tWPI6jeBlsNlPEd0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"l0EKjWwamCsZGsuqxpshe","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
