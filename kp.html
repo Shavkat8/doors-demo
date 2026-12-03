@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Интернет-магазин дверей — коммерческое предложение</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2ede6;--bg2:#e9e1d6;--card:#faf8f4;--ink:#2b2622;--sec:#71675d;--line:#e0d6c9;--br:#9b7650;--br2:#76563a;--dark:#2a231f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--bg);font-size:15px;line-height:1.55;font-variant-numeric:lining-nums}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.1}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+header{padding:64px 0 46px;border-bottom:1px solid var(--line)}
+.kick{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:var(--br2)}
+h1{font-size:60px;margin:10px 0 16px}.lead{color:var(--sec);max-width:680px;font-size:16px}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:13px 24px;font-weight:600;font-size:14px;background:linear-gradient(135deg,#b08a5f,var(--br2));color:#fff;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid #cfc3b3}
+section{padding:54px 0;border-bottom:1px solid var(--line)}h2{font-size:40px;margin-bottom:22px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card h3{font-size:24px;margin-bottom:6px}.card p,.card li{font-size:14px;color:var(--sec)}
+ul{list-style:none}li{position:relative;padding-left:18px;margin:6px 0}li:before{content:"";position:absolute;left:2px;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--br)}
+.plan{display:flex;flex-direction:column}.plan .price{font-family:"Cormorant Garamond",serif;font-size:44px;font-weight:600;line-height:1;margin:10px 0 2px;color:var(--ink)}
+.plan .term{font-size:13px;color:var(--sec);margin-bottom:12px}.plan.best{background:#f1e5d4;border-color:#dcc6a8;position:relative}
+.plan.best:after{content:"Рекомендую";position:absolute;top:-11px;left:22px;background:var(--br2);color:#fff;font-size:11px;padding:3px 10px;border-radius:999px}
+.plan li{color:var(--ink)}.plan .plus{font-size:12px;color:var(--br2);margin:4px 0 2px}
+table{width:100%;border-collapse:collapse;font-size:14px;background:var(--card);border-radius:18px;overflow:hidden}
+th,td{padding:12px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:var(--bg2);font-weight:600;font-size:13px}td.n{white-space:nowrap;text-align:right}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.step{counter-increment:s}.step:before{content:counter(s);display:flex;width:32px;height:32px;border:1px solid var(--br);border-radius:50%;align-items:center;justify-content:center;font-family:"Cormorant Garamond",serif;font-size:18px;margin-bottom:8px}
+.step b{display:block;font-size:14px}.step span{font-size:13px;color:var(--sec)}
+.note{font-size:13px;color:var(--sec);margin-top:12px}
+.demo{display:grid;grid-template-columns:1.2fr 1fr;gap:26px;align-items:center}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:8px 20px}
+footer{padding:36px 0 60px;color:var(--sec);font-size:13px}
+@media(max-width:860px){h1{font-size:42px}h2{font-size:32px}.grid3,.grid2,.demo{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.feat{grid-template-columns:1fr}.wrap{padding:0 16px}table{font-size:13px}th,td{padding:10px}}
+@media print{body{background:#fff}section{break-inside:avoid;padding:28px 0}.btn{display:none}header{padding:30px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="kick">Коммерческое предложение · декабрь 2026</div>
+  <h1>Интернет-магазин дверей<br>с расчётом комплекта</h1>
+  <p class="lead">Сайт для салона дверей в Ульяновске: каталог с фильтрами, карточка модели, где покупатель сам собирает комплект — полотно, коробка, наличники, доборы и фурнитура — и видит честную смету. Заявки сразу приходят менеджеру.</p>
+  <div style="display:flex;gap:10px;margin-top:24px;flex-wrap:wrap"><a class="btn" href="./">Открыть демо-макет</a><a class="btn ghost" href="#plans">Тарифы и цены</a></div>
+</div></header>
+
+<section><div class="wrap demo">
+  <div><h2>Что уже можно посмотреть</h2><p class="lead">Рабочий макет — не картинка, а кликабельная страница. Работает на компьютере и телефоне. Модели и цены в нём примерные; в настоящий сайт загрузим ваши прайсы и фото.</p></div>
+  <div class="card"><div class="feat">
+    <ul><li>Каталог, фильтры со счётчиками</li><li>Быстрый подбор плитками</li><li>Избранное и сравнение</li><li>Примерка двери к цвету стены</li></ul>
+    <ul><li>Цвета с доплатами по прайсу</li><li>Размер: полотно, проём или «не знаю»</li><li>Доборы по толщине стены</li><li>Корзина на всю квартиру + услуги</li></ul>
+  </div></div>
+</div></section>
+
+<section id="plans"><div class="wrap">
+  <h2>Три варианта</h2>
+  <div class="grid3">
+    <div class="card plan"><h3>Старт</h3><div class="price">65 000 ₽</div><div class="term">2–3 недели</div>
+      <ul><li>Дизайн как в макете, адаптив под телефон</li><li>До 100 моделей — заводим вручную</li><li>Каталог с фильтрами и поиском</li><li>Карточка с расчётом комплекта по общим правилам салона</li><li>Корзина и заявки в Telegram и на почту</li><li>Форма замера, контакты, работы, FAQ</li><li>Админка: менять модели, цены, фото</li><li>Яндекс Метрика, Вебмастер, базовое SEO</li><li>Домен, хостинг, SSL — настрою</li></ul></div>
+    <div class="card plan best"><h3>Магазин</h3><div class="price">120 000 ₽</div><div class="term">4–5 недель</div>
+      <div class="plus">Всё из «Старта», плюс:</div>
+      <ul><li>Загрузка прайсов 1–2 фабрик из Excel — сотни моделей без ручного ввода</li><li>Цвета и доплаты за цвет, размер, стекло — по прайсу</li><li>Комплект по правилам фабрики: коробка, наличники, доборы</li><li>Размер по проёму, подсказка полотна</li><li>Избранное, сравнение, примерка к стене</li><li>Обновление цен: загрузили новый прайс — цены на сайте обновились</li><li>Обучение работе с админкой</li></ul></div>
+    <div class="card plan"><h3>Под ключ</h3><div class="price">150 000 ₽</div><div class="term">6–7 недель</div>
+      <div class="plus">Всё из «Магазина», плюс:</div>
+      <ul><li>До 4 фабрик в каталоге</li><li>Страницы категорий и коллекций под поиск Яндекса</li><li>Передача заявок в CRM (amoCRM или Битрикс24)</li><li>Онлайн-оплата или рассрочка — по договору салона с банком</li><li>Месяц поддержки после запуска</li></ul></div>
+  </div>
+  <p class="note">Оплата: 50% перед стартом, 50% после запуска. Правки по ходу работы — без доплаты, если не меняют объём тарифа.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Для сравнения — рынок</h2>
+  <table><tr><th>Вариант</th><th>Что получаете</th><th class="n">Цена</th></tr>
+    <tr><td>Конструктор (Tilda и т. п.) + шаблон</td><td>Витрина без расчёта комплекта, цены вручную, ежемесячная подписка</td><td class="n">30–60 тыс. ₽</td></tr>
+    <tr><td>Фрилансер, магазин на CMS</td><td>Каталог и корзина, расчёт комплекта обычно не делают</td><td class="n">60–120 тыс. ₽</td></tr>
+    <tr><td>Студия, сайт с расчётом комплекта по прайсам</td><td>Как тариф «Магазин» / «Под ключ»</td><td class="n">150–300 тыс. ₽</td></tr>
+  </table>
+  <p class="note">Примерные ориентиры рынка, цены зависят от исполнителя и объёма.</p>
+</div></section>
+
+<section><div class="wrap grid2">
+  <div><h2>Расходы после запуска</h2>
+    <table><tr><th>Статья</th><th class="n">Сколько</th></tr>
+      <tr><td>Хостинг (сервер в России)</td><td class="n">≈ 600–1 200 ₽/мес</td></tr>
+      <tr><td>Домен .ru</td><td class="n">≈ 300–900 ₽/год</td></tr>
+      <tr><td>SSL-сертификат</td><td class="n">бесплатно</td></tr>
+      <tr><td>Поддержка: прайсы, правки, обновления — по желанию</td><td class="n">3 000 ₽/мес</td></tr>
+    </table>
+    <p class="note">Сайт и домен оформляются на салон — всё ваше, без привязки ко мне.</p></div>
+  <div><h2>Что нужно от салона</h2>
+    <div class="card"><ul>
+      <li>Прайсы фабрик в Excel — главное, от них зависит расчёт</li>
+      <li>Правила комплекта: сколько коробок и наличников на дверь, цены доборов и фурнитуры</li>
+      <li>Тарифы на замер, доставку, подъём и монтаж</li>
+      <li>Фото дверей (из каталогов фабрик — с их разрешения) и фото ваших работ</li>
+      <li>Название, логотип, адрес салона, телефоны, мессенджеры</li>
+      <li>Реквизиты ИП — для подвала сайта, оферты и политики данных</li>
+      <li>Куда слать заявки: Telegram, почта, CRM</li>
+    </ul></div></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Как будем работать</h2>
+  <div class="steps">
+    <div class="step"><b>Бриф и материалы</b><span>Прайсы, фото, правила комплекта.</span></div>
+    <div class="step"><b>Дизайн по макету</b><span>Ваш логотип, цвета, тексты. Согласуем.</span></div>
+    <div class="step"><b>Каталог и расчёт</b><span>Загрузка прайсов, проверка смет с менеджером.</span></div>
+    <div class="step"><b>Запуск</b><span>Домен, хостинг, заявки, Метрика.</span></div>
+    <div class="step"><b>Обучение</b><span>Как менять цены и модели в админке.</span></div>
+  </div>
+  <p class="note">Тексты оферты и политики конфиденциальности дам шаблоном — перед запуском их стоит показать юристу.</p>
+</div></section>
+
+<footer><div class="wrap">Демо-макет: <a href="./">открыть</a>. Все цены в предложении — без НДС, действуют 30 дней.</div></footer>
+</body>
+</html>

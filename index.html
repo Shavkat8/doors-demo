@@ -2,343 +2,463 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Двери Ульяновск — макет интернет-магазина</title>
+<meta name="description" content="Демо-макет интернет-магазина дверей с расчётом комплекта: полотно, коробка, наличники, доборы и фурнитура.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#faf8f5;--card:#fff;--txt:#1c1b19;--sec:#6b665f;--line:#e7e3dd;--acc:#b4532a;--acc2:#8f3f1e;--soft:#f1eee9}
-*{box-sizing:border-box;margin:0;padding:0}html,body{overflow-x:hidden}
-body{font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--txt);line-height:1.5}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
-.badge-demo{background:#1c1b19;color:#fff;text-align:center;font-size:13px;padding:6px}
-header{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
-.hdr{display:flex;align-items:center;gap:24px;height:70px}
-.logo{font-weight:700;font-size:20px;letter-spacing:.5px}.logo span{color:var(--acc)}
-nav{display:flex;gap:20px;font-size:15px;color:var(--sec)}nav a:hover{color:var(--txt)}
-.hdr-r{margin-left:auto;display:flex;align-items:center;gap:16px}
-.phone{font-weight:600}.btn{display:inline-block;background:var(--acc);color:#fff;border:0;border-radius:10px;padding:12px 20px;font-size:15px;cursor:pointer}
-.btn:hover{background:var(--acc2)}.btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
-.cart{position:relative;font-size:22px;cursor:pointer}.cart b{position:absolute;top:-6px;right:-10px;background:var(--acc);color:#fff;border-radius:10px;font-size:11px;padding:1px 6px}
-.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;padding:60px 0}
-.hero h1{font-size:44px;line-height:1.1;margin-bottom:16px}.hero p{color:var(--sec);font-size:18px;margin-bottom:24px}
-.hero-ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px 0 28px}.hero-ul li:before{content:"✓ ";color:var(--acc);font-weight:700}
-.hero-art{display:flex;gap:16px;justify-content:center}
-section{padding:50px 0}h2{font-size:30px;margin-bottom:24px}
-.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.cat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;cursor:pointer;transition:.2s}.cat:hover{border-color:var(--acc);transform:translateY(-2px)}
-.cat h3{font-size:17px;margin:10px 0 4px}.cat small{color:var(--sec)}
-.shop{display:grid;grid-template-columns:240px 1fr;gap:24px}
-.filters{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;height:fit-content;position:sticky;top:90px}
-.filters h4{font-size:14px;margin:14px 0 8px}.filters label{display:block;font-size:14px;color:var(--sec);margin:4px 0;cursor:pointer}
-.filters input[type=range]{width:100%}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.prod{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;cursor:pointer;transition:.2s}
-.prod:hover{box-shadow:0 10px 30px rgba(0,0,0,.07)}
-.prod .img{background:var(--soft);border-radius:12px;height:220px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;position:relative}
-.tag{position:absolute;top:10px;left:10px;background:var(--acc);color:#fff;font-size:12px;border-radius:8px;padding:2px 8px}
-.prod h3{font-size:16px}.prod .meta{color:var(--sec);font-size:13px;margin:4px 0 10px}
-.price{font-size:20px;font-weight:700}.price s{color:var(--sec);font-size:14px;font-weight:400;margin-left:6px}
-.dots{display:flex;gap:6px;margin:8px 0}.dots i{width:16px;height:16px;border-radius:50%;border:1px solid var(--line)}
-.prod .btn{margin-top:auto;text-align:center}
-.services{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.srv{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}.srv b{display:block;font-size:22px;color:var(--acc);margin:8px 0}
-.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;counter-reset:s}
-.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;font-size:14px}.step:before{counter-increment:s;content:counter(s);display:block;font-size:26px;font-weight:700;color:var(--acc)}
-.works{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.work{background:var(--soft);border-radius:14px;height:170px;display:flex;align-items:center;justify-content:center;color:var(--sec);font-size:13px;text-align:center;padding:10px}
-.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.rev{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;font-size:15px}.rev .st{color:#e0a100}
-.quiz{background:#1c1b19;color:#fff;border-radius:20px;padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
-.quiz h2{color:#fff}.quiz p{color:#cfcac2}.qbox{background:#2a2925;border-radius:14px;padding:20px}
-.qopts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.qopts button{background:#3a3833;color:#fff;border:1px solid #4a4741;border-radius:10px;padding:12px;cursor:pointer;font-size:14px}.qopts button:hover{border-color:var(--acc)}
-.zamer{display:grid;grid-template-columns:1fr 1fr;gap:30px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px}
-.zamer input,.zamer select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font-size:15px;margin-bottom:10px;background:#fff}
-.agree{font-size:12px;color:var(--sec);display:flex;gap:8px;align-items:flex-start;margin:6px 0 12px}
-footer{background:#1c1b19;color:#cfcac2;padding:40px 0;margin-top:40px;font-size:14px}.foot{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:20px}.foot b{color:#fff;display:block;margin-bottom:8px}.foot a{display:block;margin:4px 0}
-.modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
-.modal.on{display:flex}.mbox{background:var(--card);border-radius:20px;max-width:960px;width:100%;max-height:92vh;overflow:auto;display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:28px;position:relative}
-.close{position:absolute;top:14px;right:18px;font-size:26px;cursor:pointer;color:var(--sec)}
-.mimg{background:var(--soft);border-radius:16px;display:flex;align-items:center;justify-content:center;min-height:440px}
-.opt h4{font-size:14px;margin:16px 0 8px;color:var(--sec)}.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14px;cursor:pointer;background:#fff}.chip.on{border-color:var(--acc);background:#fbefe9}
-.colors .chip{width:36px;height:36px;padding:0;border-radius:50%}
-.calc{background:var(--soft);border-radius:14px;padding:16px;margin-top:18px;font-size:14px}.calc div{display:flex;justify-content:space-between;margin:4px 0}
-.calc .tot{font-size:22px;font-weight:700;border-top:1px solid var(--line);padding-top:8px;margin-top:8px}
-.chk{display:flex;gap:8px;align-items:center;font-size:14px;margin:6px 0;cursor:pointer}
-.char{font-size:13px;color:var(--sec);margin-top:14px}.char td{padding:3px 10px 3px 0}
-.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#1c1b19;color:#fff;padding:12px 20px;border-radius:12px;display:none;z-index:60}
-.coll{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}.coll .chip.on{background:#1c1b19;color:#fff;border-color:#1c1b19}
-.toolbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;font-size:14px;color:var(--sec);gap:10px;flex-wrap:wrap}
-.cmp{font-size:13px;color:var(--sec);display:flex;gap:6px;align-items:center;margin-top:8px}
-.cmpbar{position:fixed;bottom:16px;right:16px;background:#1c1b19;color:#fff;border-radius:14px;padding:12px 16px;display:none;z-index:40;gap:12px;align-items:center}
-.perks{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:-20px}.perk{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;font-size:14px}.perk b{display:block;font-size:16px}
-.room{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}.room .chip{font-size:12px;padding:6px 10px}
-.mimg{transition:background .3s;height:500px;min-height:0!important;align-self:start;align-items:flex-end!important;padding-bottom:58px;position:sticky;top:0}
-.apt{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;display:grid;grid-template-columns:1.2fr 1fr;gap:28px}
-.apt table{width:100%;border-collapse:collapse;font-size:14px}.apt td{padding:8px 4px;border-bottom:1px solid var(--line)}.apt input,.apt select{padding:8px;border:1px solid var(--line);border-radius:8px;width:100%}
-.apt .sum{font-size:28px;font-weight:700}
-.photo{background:var(--soft);border:2px dashed #cfc8bd;border-radius:16px;padding:26px;text-align:center}
+:root{--bg:#f2ede6;--bg2:#e9e1d6;--card:#faf8f4;--ink:#2b2622;--sec:#71675d;--line:#e0d6c9;--br:#9b7650;--br2:#76563a;--dark:#2a231f;--ok:#4f7a4a;--warn:#a5642c;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}html,body{overflow-x:hidden}
+body{font-family:Manrope,Segoe UI,Arial,sans-serif;font-weight:400;font-variant-numeric:lining-nums;color:var(--ink);background:var(--bg);font-size:15px;line-height:1.5}
+h1,h2,h3,.serif,b{font-variant-numeric:lining-nums}h1,h2,h3,.serif{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;letter-spacing:.2px;line-height:1.1}
+h2{font-size:42px;margin-bottom:10px}a{color:inherit}button{font:inherit;cursor:pointer;color:inherit}
+input,select{font:inherit;color:var(--ink)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+section{padding:72px 0}.lead{color:var(--sec);max-width:560px}.shead{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:30px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:13px 24px;font-weight:600;font-size:14px;background:linear-gradient(135deg,#b08a5f,var(--br2));color:#fff;text-decoration:none;transition:filter .2s}
+.btn:hover{filter:brightness(1.08)}.btn.ghost{background:transparent;color:var(--ink);border:1px solid #cfc3b3}.btn.dark{background:var(--dark)}.btn.light{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.5);color:#fff}
+.pill{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px;font-size:13px;cursor:pointer;user-select:none;white-space:nowrap}
+.pill.on{background:var(--dark);border-color:var(--dark);color:#fff}.pill small{opacity:.6;font-size:11px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
+.demo{background:var(--dark);color:#e9dfd2;text-align:center;font-size:12px;padding:7px 12px}
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(242,237,230,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:26px;height:68px}.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo b{font-family:"Cormorant Garamond",serif;font-size:22px;font-weight:600;line-height:1}.logo small{display:block;font-size:10px;color:var(--sec);letter-spacing:.4px}
+nav{display:flex;gap:20px;font-size:14px;flex:1}nav a{text-decoration:none;color:#4a423b}nav a:hover{color:var(--br2)}
+.hicons{display:flex;gap:8px;align-items:center}.ic{position:relative;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);display:flex;align-items:center;justify-content:center}
+.ic i{position:absolute;top:-4px;right:-4px;background:var(--br2);color:#fff;font-style:normal;font-size:10px;min-width:17px;height:17px;border-radius:9px;display:flex;align-items:center;justify-content:center;padding:0 4px}
+.phone{font-weight:600;text-decoration:none;font-size:15px;white-space:nowrap}.burger{display:none}
+.mnav{display:none}
+/* hero */
+.hero{position:relative;min-height:600px;display:flex;align-items:center;overflow:hidden;color:#fff;background:#3b3029}
+.hero .scene{position:absolute;inset:0;width:100%;height:100%}
+.hero .in{position:relative;z-index:2;width:100%}.hero .in>*{max-width:640px}.hero h1{font-size:72px;margin-bottom:18px}
+.hero p{font-size:17px;color:#efe5d9;margin-bottom:26px;font-weight:300}.hero .row{display:flex;gap:10px;flex-wrap:wrap}
+.hero .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.hero .tags span{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 13px;font-size:13px;background:rgba(0,0,0,.18)}
+.hero .cap{position:absolute;right:28px;bottom:16px;font-size:11px;opacity:.6;z-index:2}
+/* try-on */
+.try{display:grid;grid-template-columns:1fr 1.15fr;gap:50px;align-items:center}
+.stage{height:460px;border-radius:24px;position:relative;overflow:hidden;transition:background .4s;display:flex;align-items:flex-end;justify-content:center}
+.stage .floor{position:absolute;left:0;right:0;bottom:0;height:70px;background:linear-gradient(#b58b62,#9c7350)}
+.stage .plinth{position:absolute;left:0;right:0;bottom:70px;height:10px;background:#efe9e1}
+.tframe{position:relative;width:190px;height:360px;margin-bottom:70px;background:#3b322c;border:9px solid #e8e1d7;border-bottom:0;box-shadow:0 0 0 1px rgba(0,0,0,.06)}
+.tleaf{position:absolute;inset:0;transform-origin:left center;transition:transform .9s cubic-bezier(.2,.7,.2,1);background:#f4f1ec;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.tleaf:before,.tleaf:after{content:"";position:absolute;left:18px;right:18px;border:1px solid rgba(0,0,0,.09)}.tleaf:before{top:20px;height:150px}.tleaf:after{bottom:20px;height:150px}
+.tleaf .h{position:absolute;right:14px;top:52%;width:26px;height:5px;border-radius:3px;background:#8c8379}
+.stage.open .tleaf{transform:perspective(900px) rotateY(-68deg)}
+.walls{display:flex;gap:10px;align-items:center;margin-top:14px;flex-wrap:wrap;font-size:13px;color:var(--sec)}
+.sw{width:30px;height:30px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--line);cursor:pointer;display:inline-block;vertical-align:middle;margin-right:6px}.sw.on{box-shadow:0 0 0 2px var(--br2)}
+/* categories */
+.cats{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.cat{overflow:hidden;cursor:pointer;transition:transform .2s}.cat:hover{transform:translateY(-3px)}
+.cat .im{height:150px;background:var(--bg2);display:flex;align-items:flex-end;justify-content:center}.cat .tx{padding:14px}.cat b{font-family:"Cormorant Garamond",serif;font-size:20px;font-weight:600;display:block;line-height:1.1}.cat small{color:var(--sec);font-size:12px}
+.quick{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}.qk{display:flex;gap:10px;align-items:center;padding:10px;cursor:pointer}.qk .sq{width:34px;height:46px;border-radius:6px;flex:0 0 auto;border:1px solid rgba(0,0,0,.08)}
+.qk b{font-size:13px;font-weight:600;display:block;line-height:1.2}.qk small{font-size:11px;color:var(--sec)}
+/* catalog */
+.shop{display:grid;grid-template-columns:260px minmax(0,1fr);gap:26px}
+.filters{padding:20px;height:fit-content;position:sticky;top:86px}
+.filters h4{font-size:12px;text-transform:uppercase;letter-spacing:.8px;color:var(--sec);margin:16px 0 8px;font-weight:600}.filters h4:first-of-type{margin-top:0}
+.fl{display:flex;justify-content:space-between;align-items:center;font-size:14px;padding:4px 0;cursor:pointer}.fl span{display:flex;gap:8px;align-items:center}.fl small{color:var(--sec);font-size:12px}
+.fl input{accent-color:var(--br2);width:15px;height:15px}
+.bar{display:flex;gap:10px;align-items:center;margin-bottom:16px;flex-wrap:wrap}
+.search{flex:1;min-width:200px;display:flex;border:1px solid var(--line);background:var(--card);border-radius:999px;overflow:hidden}.search input{flex:1;border:0;background:none;padding:11px 16px;outline:none;min-width:0}
+.bar select{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:10px 14px}
+.found{font-size:13px;color:var(--sec);margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.prod{overflow:hidden;cursor:pointer;display:flex;flex-direction:column;transition:box-shadow .2s}.prod:hover{box-shadow:0 10px 30px rgba(60,40,20,.1)}
+.prod .im{height:270px;background:linear-gradient(#efe8de,#e6ddd0);position:relative;display:flex;align-items:flex-end;justify-content:center;padding-top:16px}
+.prod .acts{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:6px}.prod .acts button{width:34px;height:34px;border-radius:50%;border:0;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.prod .acts button.on{background:var(--dark);color:#fff}
+.badge{position:absolute;left:10px;top:10px;background:var(--br2);color:#fff;font-size:11px;padding:3px 9px;border-radius:999px}
+.prod .tx{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}.prod h3{font-size:23px;font-weight:600}.prod .meta{font-size:12px;color:var(--sec);margin:2px 0 10px}
+.prod .from{font-size:11px;color:var(--sec);margin-top:auto}.prod .pr{font-family:"Cormorant Garamond",serif;font-size:26px;font-weight:600;line-height:1}
+.prod .kit{font-size:12px;color:var(--br2);margin-top:3px}
+.empty{padding:40px;text-align:center;color:var(--sec);grid-column:1/-1}
+.fbtn{display:none}
+/* kit scheme */
+.dark{background:var(--dark);color:#efe6db}.dark .lead{color:#bcae9f}
+.kitg{display:grid;grid-template-columns:1fr 1fr;gap:24px}.kitg .card{color:var(--ink);padding:24px}
+.parts{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.ptext{font-size:14px;color:var(--sec);margin-top:14px;min-height:64px}
+.est{font-size:14px}.est .ln{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.est .ln small{display:block;color:var(--sec);font-size:12px}
+.est .tot{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding-top:14px}.est .tot b{font-family:"Cormorant Garamond",serif;font-size:34px;font-weight:600;white-space:nowrap}
+.tag{font-size:11px;background:#f3e4d0;color:var(--warn);border-radius:999px;padding:2px 9px;white-space:nowrap;height:fit-content}
+svg .part{transition:opacity .3s}
+/* steps, services, faq */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;position:relative}.st b{display:flex;width:34px;height:34px;border:1px solid var(--br);border-radius:50%;align-items:center;justify-content:center;font-family:"Cormorant Garamond",serif;font-size:18px;margin-bottom:10px;background:var(--bg2)}
+.st h4{font-size:15px;font-weight:600;margin-bottom:4px}.st p{font-size:13px;color:var(--sec)}
+.cta{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 26px;margin-top:26px;background:#efe2cf;border:1px solid #e2cfb4}
+.cta h3{font-size:26px}.cta p{font-size:14px;color:var(--sec)}
+.srv{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.srv .card{padding:18px}.srv small{font-size:12px;color:var(--sec);display:block}.srv b{font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:600;display:block;margin:4px 0}
+.faq{max-width:860px}.qa{border-bottom:1px solid var(--line)}.qa button{width:100%;text-align:left;background:none;border:0;padding:17px 0;font-weight:600;display:flex;justify-content:space-between;gap:20px}
+.qa button:after{content:"+";color:var(--br);font-size:22px;line-height:1;font-weight:300;transition:transform .2s}.qa.on button:after{transform:rotate(45deg)}
+.qa div{display:none;padding:0 0 18px;color:var(--sec);font-size:14px;max-width:720px}.qa.on div{display:block}
+.works{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.work{height:240px;border-radius:16px;background:linear-gradient(160deg,#ddd3c6,#cbbfae);display:flex;align-items:flex-end;padding:14px;font-size:12px;color:#5d544b}
+.work:nth-child(2){background:linear-gradient(160deg,#cfd3cf,#b7bdb7)}.work:nth-child(3){background:linear-gradient(160deg,#d8cbbd,#b9a38c)}.work:nth-child(4){background:linear-gradient(160deg,#d9d4cc,#a9a196)}
+.contacts{display:grid;grid-template-columns:1.3fr 1fr;gap:18px}.contacts .card{padding:28px}.contacts h3{font-size:34px;margin-bottom:16px}.contacts dt{font-size:12px;color:var(--sec);margin-top:12px}.contacts dd{font-size:15px}
+.form{display:grid;gap:10px;margin-top:14px}.form input,.form select{border:1px solid var(--line);background:#fff;border-radius:12px;padding:12px 14px;width:100%}
+.agree{display:flex;gap:8px;font-size:12px;color:var(--sec);align-items:flex-start}.form .agree input{width:auto;margin-top:3px}
+footer{background:#24201d;color:#cfc4b6;padding:46px 0 26px;font-size:14px}.ft{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:26px}.ft b{color:#fff;font-weight:600;display:block;margin-bottom:10px}.ft a{display:block;text-decoration:none;margin:4px 0;color:#cfc4b6}
+.legal{border-top:1px solid #3a332d;margin-top:30px;padding-top:16px;font-size:12px;color:#8f8579}
+/* modal (product) */
+.ov{position:fixed;inset:0;background:rgba(30,24,20,.5);z-index:80;display:none;align-items:flex-start;justify-content:center;overflow:auto;padding:30px 16px}.ov.on{display:flex}
+.pm{width:100%;max-width:1180px;background:var(--bg);border-radius:24px;padding:26px;position:relative}
+.x{position:absolute;right:16px;top:14px;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-size:20px;line-height:1;z-index:5}
+.crumbs{font-size:12px;color:var(--sec);margin-bottom:14px;padding-right:44px}
+.pgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:34px}
+.pimg{background:linear-gradient(#efe8de,#e3d9cb);border-radius:20px;height:560px;display:flex;align-items:flex-end;justify-content:center;position:sticky;top:0}
+.note{font-size:12px;color:var(--sec);margin-top:10px}
+.ptitle small{color:var(--sec);font-size:13px}.ptitle h2{font-size:52px;margin:2px 0 10px}.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chips>span:not(.pill){font-size:12px;border:1px solid var(--line);border-radius:999px;padding:4px 11px;background:var(--card)}
+.pfrom{margin:14px 0 18px;color:var(--sec);font-size:14px}.pfrom b{font-family:"Cormorant Garamond",serif;font-size:38px;color:var(--ink);font-weight:600;margin-left:6px}
+.cfg{padding:20px}.cfg h4{font-size:15px;font-weight:600;margin-bottom:10px}.blk{padding-bottom:18px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+.lbl{font-size:12px;color:var(--sec);margin:10px 0 6px}
+.csearch{width:100%;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#fff;margin-bottom:8px}
+.colors{max-height:210px;overflow:auto;padding-right:4px}.colors .grp{font-size:11px;color:var(--sec);margin:8px 0 6px;text-transform:uppercase;letter-spacing:.6px}
+.colors .pill{margin:0 4px 6px 0;padding:5px 11px 5px 6px}.colors .pill i{width:18px;height:18px;border-radius:50%;border:1px solid rgba(0,0,0,.12);display:inline-block}
+.seg{display:flex;background:var(--bg2);border-radius:999px;padding:4px;gap:4px}.seg button{flex:1;border:0;background:none;border-radius:999px;padding:9px 6px;font-size:13px}.seg button.on{background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.08);font-weight:600}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.cfg input[type=number]{width:100%;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#fff}
+.hint{font-size:12px;color:var(--sec);margin-top:6px}.hint.ok{color:var(--ok)}.hint.warn{color:var(--warn)}
+.chk{display:flex;gap:9px;align-items:center;font-size:14px;cursor:pointer}.chk input{accent-color:var(--br2);width:17px;height:17px;flex:0 0 auto}
+.sums{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.sums div{border:1px solid var(--line);border-radius:14px;padding:12px;background:#fff}.sums div.hl{background:#f1e5d4;border-color:#dcc6a8}
+.sums small{font-size:12px;color:var(--sec);display:block}.sums b{font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:600;line-height:1.1;display:block}.sums em{font-style:normal;font-size:11px;color:var(--sec)}
+.pbtns{display:grid;gap:8px;margin-top:14px}.pbtns .btn{width:100%;padding:15px}
+.mstick{display:none}
+/* drawer */
+.dr{position:fixed;top:0;right:0;bottom:0;width:430px;max-width:100%;background:var(--bg);z-index:90;transform:translateX(105%);transition:transform .3s;display:flex;flex-direction:column;box-shadow:-10px 0 40px rgba(0,0,0,.15)}
+.dr.on{transform:none}.dr .hd2{display:flex;justify-content:space-between;align-items:center;padding:20px 22px;border-bottom:1px solid var(--line)}.dr .hd2 h3{font-size:30px}
+.dr .bd{flex:1;overflow:auto;padding:18px 22px}.citem{padding:12px 0;border-bottom:1px solid var(--line);font-size:14px;display:flex;justify-content:space-between;gap:10px}.citem small{display:block;color:var(--sec);font-size:12px}
+.citem button{border:0;background:none;color:var(--sec);font-size:18px}
+.dr .ft2{padding:18px 22px;border-top:1px solid var(--line)}
+.shade{position:fixed;inset:0;background:rgba(30,24,20,.4);z-index:85;display:none}.shade.on{display:block}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:var(--dark);color:#fff;padding:12px 20px;border-radius:14px;z-index:120;display:none;font-size:14px;max-width:90%}
+.cmpbar{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--dark);color:#fff;border-radius:999px;padding:8px 8px 8px 20px;z-index:50;display:none;gap:14px;align-items:center;font-size:14px;white-space:nowrap}
+.cmpt{width:100%;border-collapse:collapse;font-size:14px;margin-top:12px}.cmpt td{border-bottom:1px solid var(--line);padding:10px 8px;vertical-align:top}.cmpt td:first-child{color:var(--sec);width:140px}
 .mbar{display:none}
-.fbtn,.mbuy,.fclose,.fshade{display:none}.fshade{position:fixed}
+/* responsive */
+@media(max-width:1100px){nav{display:none}.burger{display:flex}.cats{grid-template-columns:repeat(3,1fr)}.quick{grid-template-columns:repeat(3,1fr)}.srv{grid-template-columns:repeat(3,1fr)}.hd{justify-content:space-between}}
 @media(max-width:900px){
- .fbtn{display:inline-block;background:#1c1b19;color:#fff;border:0;border-radius:10px;padding:9px 14px;font-size:14px}
- .filters{position:fixed!important;top:0;left:0;bottom:0;width:86%;max-width:340px;z-index:70;overflow:auto;border-radius:0 16px 16px 0;transform:translateX(-105%);transition:transform .25s;box-shadow:0 0 40px rgba(0,0,0,.25)}
- .filters.open{transform:none}.fclose{display:block;width:100%;margin-top:16px}
- .fshade{position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:65;display:none}.fshade.on{display:block}
+ h2{font-size:34px}.hero h1{font-size:52px}.try,.kitg,.pgrid,.contacts{grid-template-columns:minmax(0,1fr)}.shop{grid-template-columns:minmax(0,1fr)}
+ .filters{position:fixed;top:0;left:0;bottom:0;width:86%;max-width:340px;z-index:95;overflow:auto;border-radius:0 18px 18px 0;transform:translateX(-105%);transition:transform .25s}
+ .filters.on{transform:none}.fbtn{display:inline-flex}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .steps{grid-template-columns:1fr 1fr}.works{grid-template-columns:1fr 1fr}.ft{grid-template-columns:1fr 1fr}
+ .pimg{position:relative;height:420px}.phone{display:none}
+ .mnav.on{display:block;position:fixed;top:68px;left:0;right:0;background:var(--bg);z-index:39;border-bottom:1px solid var(--line);padding:10px 28px 20px}.mnav a{display:block;padding:11px 0;border-bottom:1px solid var(--line);text-decoration:none}
 }
 @media(max-width:560px){
- .grid{grid-template-columns:1fr 1fr!important;gap:10px}
- .prod{padding:10px;border-radius:12px}.prod .img{height:150px}.prod .img svg{width:70px;height:134px}
- .prod h3{font-size:14px}.prod .meta{font-size:11px;margin:2px 0 6px}.price{font-size:15px}.price s{font-size:11px}
- .prod .btn{padding:8px;font-size:13px;margin-top:8px!important}.prod .cmp{font-size:11px}.dots i{width:12px;height:12px}
- .coll{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.coll .chip{white-space:nowrap}
- .modal{padding:0;align-items:stretch}.modal .mbox{border-radius:0;max-height:100vh;height:100vh;width:100vw;max-width:100vw;padding:16px 16px 90px;grid-template-columns:minmax(0,1fr)}.mbox>*{min-width:0}
- .mimg{height:300px;position:static!important}.mbuy{display:flex;position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 14px;gap:10px;align-items:center;z-index:55}
- .mbuy{width:100%;max-width:100vw;box-sizing:border-box}.mbuy>div{flex:0 0 auto}.mbuy b{font-size:18px;white-space:nowrap}.mbuy small{display:block;color:var(--sec);font-size:11px}.mbuy .btn{flex:1 1 0;min-width:0;text-align:center;padding:12px}
- .cmpbar{bottom:70px;right:10px;left:10px;justify-content:space-between}
-}
-@media(max-width:900px){.perks,.apt{grid-template-columns:1fr 1fr}.mbar{display:flex;position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);z-index:45}.mbar a{flex:1;text-align:center;padding:10px 4px;font-size:12px}body{padding-bottom:60px}}
-@media(max-width:900px){.hero,.shop,.quiz,.zamer,.mbox{grid-template-columns:1fr}.cats,.services,.works{grid-template-columns:1fr 1fr}.grid,.reviews{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}nav{display:none}.hero h1{font-size:32px}.filters{position:static}.foot{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.grid,.reviews,.cats,.services,.works,.perks,.apt,.steps{grid-template-columns:1fr}
-.hero-art svg{width:90px;height:173px}.hdr-r .btn,.phone{display:none}.apt table,.apt select{font-size:12px}.hero h1{font-size:28px}.hero-ul{grid-template-columns:1fr}
-.badge-demo{font-size:11px}.qopts{grid-template-columns:1fr}.mbox{padding:18px}.mimg{min-height:300px}.mimg svg{width:150px;height:286px}.toolbar{font-size:13px}}
-@media(max-width:900px){.apt{grid-template-columns:1fr}}
-
-/* === мобильная доработка === */
-.shop>*,.prod,.grid>*{min-width:0}
-.zamer input[type=checkbox],.agree input{width:auto!important;margin:3px 0 0!important;flex:0 0 auto}
-@media(max-width:560px){
- .wrap{padding:0 14px}.hero{padding:28px 14px!important;gap:18px}
- section{padding:28px 0}h2{font-size:23px;margin-bottom:14px;line-height:1.2}
- .hero p{font-size:15px;margin-bottom:14px}.hero-ul{margin:10px 0 18px;font-size:14px;gap:6px}
- .hero .btn{padding:11px 14px;font-size:14px;margin-bottom:6px}
- .perks{grid-template-columns:1fr 1fr!important;gap:8px;margin-top:0}.perk{padding:10px;font-size:12px}.perk b{font-size:13px}
- .cats{grid-template-columns:1fr 1fr!important;gap:10px}.cat{padding:12px;text-align:center}.cat svg{width:40px;height:77px}.cat h3{font-size:14px;margin:6px 0 2px}.cat small{font-size:11px}
- .toolbar{gap:8px}.toolbar #cnt{order:3;width:100%;font-size:12px}.toolbar .chk{font-size:13px}.toolbar select{font-size:13px;width:100%;order:4}
- .services{grid-template-columns:1fr 1fr!important;gap:10px}.srv{padding:12px;font-size:12px}.srv b{font-size:17px;margin:4px 0}
- .steps{grid-template-columns:1fr 1fr!important;gap:8px}.step{padding:10px;font-size:12px}.step:before{font-size:18px}
- .works{grid-template-columns:1fr 1fr!important;gap:8px}.work{height:110px;font-size:11px}
- .reviews .rev{padding:14px;font-size:14px}
- .apt{padding:16px;gap:14px}.apt table,.apt tbody,.apt tr,.apt td{display:block;width:100%}.apt tr:first-child{display:none}
- .apt tr{border:1px solid var(--line);border-radius:12px;padding:8px;margin-bottom:8px;position:relative}.apt td{border:0;padding:3px 0}
- .apt td:nth-child(3){font-weight:600}.apt td:last-child{position:absolute;top:8px;right:10px;width:auto}.apt td:first-child input{width:85%}
- .apt .sum{font-size:24px}.photo{padding:18px}.photo .btn{display:block;margin:6px 0}
- .quiz{padding:20px;gap:14px}.zamer{padding:18px;gap:10px}
- .foot{gap:14px;font-size:13px}
- .mimg{height:320px!important;padding-bottom:44px!important;overflow:hidden}.mimg svg{height:230px!important;width:auto!important;max-width:60%}
- .modal .close{position:fixed!important;top:12px;right:12px;z-index:60;background:#fff;border-radius:50%;width:36px;height:36px;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+ body{font-size:14px;padding-bottom:62px}.wrap{padding:0 14px}section{padding:44px 0}h2{font-size:30px}.hd{gap:10px}.logo b{font-size:19px}.logo small{display:none}.ic{width:36px;height:36px}
+ .hero{min-height:560px;align-items:flex-end;padding-bottom:40px}.hero h1{font-size:42px}.hero p{font-size:15px}.hero .row .btn{flex:1 1 100%}.hero .cap{display:none}
+ .stage{height:380px}.tframe{width:150px;height:290px}.cats{grid-template-columns:1fr 1fr}.cat .im{height:110px}.cat:last-child{grid-column:span 2}
+ .quick{grid-template-columns:1fr 1fr}.grid{gap:10px}.prod .im{height:190px}.prod .im svg{height:170px;width:auto}.prod .tx{padding:10px 12px 12px}.prod h3{font-size:19px}.prod .meta{font-size:11px}.prod .pr{font-size:21px}.prod .kit{font-size:11px}
+ .prod .acts button{width:30px;height:30px}.srv{grid-template-columns:1fr 1fr}.srv .card:last-child{grid-column:span 2}.cta{flex-direction:column;align-items:flex-start}
+ .steps{grid-template-columns:1fr}.work{height:150px}.ft{grid-template-columns:1fr}
+ .ov{padding:0}.pm{border-radius:0;padding:16px 14px 100px;min-height:100%}.ptitle h2{font-size:40px}.pimg{height:340px}.pimg svg{height:300px;width:auto}
+ .mstick{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:85;background:var(--card);border-top:1px solid var(--line);padding:10px 14px;gap:12px;align-items:center}
+ .mstick small{display:block;font-size:11px;color:var(--sec)}.mstick b{font-family:"Cormorant Garamond",serif;font-size:26px;font-weight:600;line-height:1;white-space:nowrap}.mstick .btn{flex:1}
+ .pm>.x{position:fixed;right:12px;top:12px}.seg button{font-size:12px;padding:8px 4px}
+ .mbar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:45;background:var(--card);border-top:1px solid var(--line);height:62px}
+ .mbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:11px;text-decoration:none;color:#4a423b;gap:2px}.mbar a span{font-size:18px;line-height:1}
+ .cmpbar{bottom:72px}.toast{bottom:80px}
 }
 </style>
 </head>
 <body>
-<div class="badge-demo">Демо-макет интернет-магазина дверей. Модели, цены и фото — примерные, заменим на данные из прайса.</div>
-<header><div class="wrap hdr">
-  <div class="logo">ДВЕРИ<span>73</span></div>
-  <nav><a href="#catalog">Каталог</a><a href="#services">Замер и установка</a><a href="#works">Наши работы</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a></nav>
-  <div class="hdr-r"><a class="phone" href="tel:+70000000000">+7 (8422) 00-00-00</a><div class="cart" onclick="toast('Корзина: '+cart+' шт.')">🛒<b id="cartN">0</b></div><a class="btn" href="#zamer">Вызвать замерщика</a></div>
+<div class="demo">Демо-макет. Название, модели, цены и фото — примерные, заменяются на данные салона и прайсы фабрик. <a href="kp.html" style="color:#e2c49c">Коммерческое предложение →</a></div>
+<header><div class="wrap hd">
+  <a class="logo" href="#top"><svg width="30" height="34" viewBox="0 0 30 34"><path d="M3 33V12a12 12 0 0 1 24 0v21" fill="none" stroke="#76563a" stroke-width="2"/><path d="M8 33V14a7 7 0 0 1 14 0v19" fill="#e9dccb" stroke="#76563a" stroke-width="1.2"/><circle cx="19" cy="22" r="1.2" fill="#76563a"/></svg>
+    <span><b>Двери73</b><small>подбор · комплект · монтаж</small></span></a>
+  <nav><a href="#catalog">Каталог</a><a href="#kit">Расчёт комплекта</a><a href="#works">Работы</a><a href="#steps">Замер</a><a href="#services">Доставка и монтаж</a><a href="#contacts">Контакты</a></nav>
+  <a class="phone" href="tel:+78422000000">+7 (8422) 00-00-00</a>
+  <div class="hicons">
+    <button class="ic" title="Избранное" onclick="showFav()" aria-label="Избранное">♡<i id="favN">0</i></button>
+    <button class="ic" title="Корзина и расчёт" onclick="openCart()" aria-label="Корзина">🛒<i id="cartN">0</i></button>
+    <button class="ic burger" onclick="mnav.classList.toggle('on')" aria-label="Меню">☰</button>
+  </div>
 </div></header>
+<div class="mnav" id="mnav" onclick="this.classList.remove('on')"><a href="#catalog">Каталог</a><a href="#kit">Расчёт комплекта</a><a href="#works">Работы</a><a href="#steps">Замер</a><a href="#services">Доставка и монтаж</a><a href="#contacts">Контакты</a><a href="tel:+78422000000">+7 (8422) 00-00-00</a></div>
 
-<div class="wrap hero">
-  <div>
-    <h1>Двери в Ульяновске с замером и установкой под ключ</h1>
-    <p>Межкомнатные и входные двери в наличии и под заказ. Посчитаем цену с коробкой, наличниками и установкой за 1 минуту.</p>
-    <ul class="hero-ul"><li>Бесплатный замер по городу</li><li>Установка за 1 день</li><li>Гарантия на монтаж 2 года</li><li>Более 300 моделей</li></ul>
-    <a class="btn" href="#catalog">Выбрать дверь</a> <a class="btn ghost" href="#quiz">Подобрать за 1 минуту</a>
+<div class="hero" id="top">
+  <svg class="scene" viewBox="0 0 1440 600" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+    <defs><linearGradient id="hw" x1="0" x2="1"><stop offset="0" stop-color="#2f2621"/><stop offset=".55" stop-color="#5b4b40"/><stop offset="1" stop-color="#7d6a5b"/></linearGradient>
+    <linearGradient id="hf" y1="0" y2="1"><stop offset="0" stop-color="#6e5440"/><stop offset="1" stop-color="#3e2f25"/></linearGradient>
+    <radialGradient id="lg" cx=".72" cy=".2" r=".6"><stop offset="0" stop-color="#ffe7c4" stop-opacity=".35"/><stop offset="1" stop-color="#ffe7c4" stop-opacity="0"/></radialGradient></defs>
+    <rect width="1440" height="600" fill="url(#hw)"/><rect y="510" width="1440" height="90" fill="url(#hf)"/>
+    <g transform="translate(980 120)"><rect x="-14" y="-10" width="208" height="400" fill="#d9d0c4"/><rect x="0" y="0" width="180" height="390" fill="#7f8c7e"/>
+      <rect x="18" y="22" width="144" height="160" fill="none" stroke="#6b786a" stroke-width="2"/><rect x="18" y="205" width="144" height="160" fill="none" stroke="#6b786a" stroke-width="2"/><rect x="150" y="196" width="22" height="5" rx="2" fill="#2f2a26"/></g>
+    <rect x="1230" y="250" width="12" height="12" fill="#2f2a26" opacity=".7"/>
+    <g opacity=".85"><path d="M1320 510c-10-120 20-230 70-300" stroke="#4d5a43" stroke-width="3" fill="none"/><ellipse cx="1360" cy="300" rx="70" ry="30" fill="#55664a" opacity=".6" transform="rotate(-40 1360 300)"/><ellipse cx="1390" cy="230" rx="60" ry="22" fill="#5f7150" opacity=".6" transform="rotate(-60 1390 230)"/><ellipse cx="1320" cy="380" rx="60" ry="22" fill="#4a5a40" opacity=".6" transform="rotate(-20 1320 380)"/></g>
+    <rect width="1440" height="600" fill="url(#lg)"/><rect width="1440" height="600" fill="#000" opacity=".2"/>
+  </svg>
+  <div class="wrap in">
+    <h1>Двери с честным расчётом комплекта</h1>
+    <p>Подберём модель и цвет, посчитаем полотно, коробку, наличники, доборы и фурнитуру — строкой по прайсу фабрики. Замер бесплатно по Ульяновску и области.</p>
+    <div class="row"><a class="btn" href="#catalog">Выбрать дверь</a><a class="btn light" href="#kit">Как считаем комплект</a></div>
+    <div class="tags"><span>Бесплатный замер</span><span>Образцы у вас дома</span><span>Салон в Ульяновске</span></div>
   </div>
-  <div class="hero-art" id="heroArt"></div>
+  <div class="cap">Иллюстрация. На сайте — фото интерьеров из каталогов фабрик.</div>
 </div>
 
-<div class="wrap perks">
-  <div class="perk"><b>Склад в Ульяновске</b>Популярные модели — в наличии, привезём за 1–2 дня</div>
-  <div class="perk"><b>Цена «под ключ» сразу</b>Полотно + коробка + наличники + установка — без сюрпризов</div>
-  <div class="perk"><b>Оплата частями</b>Рассрочка 0% на 4–6 месяцев</div>
-  <div class="perk"><b>Шоурум</b>Потрогайте двери вживую или по видеосвязи</div>
-</div>
-
-<section><div class="wrap"><h2>Категории</h2><div class="cats" id="cats"></div></div></section>
-
-<section id="catalog"><div class="wrap"><h2>Каталог дверей</h2>
-<div class="shop">
-  <aside class="filters">
-    <b>Фильтры</b>
-    <h4>Тип</h4><label><input type="checkbox" data-f="type" value="Межкомнатная" checked> Межкомнатные</label><label><input type="checkbox" data-f="type" value="Входная" checked> Входные</label>
-    <h4>Покрытие</h4><label><input type="checkbox" data-f="mat" value="Экошпон" checked> Экошпон</label><label><input type="checkbox" data-f="mat" value="Эмаль" checked> Эмаль</label><label><input type="checkbox" data-f="mat" value="ПВХ" checked> ПВХ</label><label><input type="checkbox" data-f="mat" value="Массив" checked> Массив</label><label><input type="checkbox" data-f="mat" value="Металл" checked> Металл</label>
-    <h4>Остекление</h4><label><input type="checkbox" data-f="glass" value="Глухая" checked> Глухая</label><label><input type="checkbox" data-f="glass" value="Со стеклом" checked> Со стеклом</label>
-    <h4>Цена до: <span id="pv">40 000</span> ₽</h4><input type="range" id="pmax" min="5000" max="40000" step="500" value="40000">
-    <h4>Наличие</h4><label><input type="checkbox" id="stock"> Только в наличии</label>
-    <button class="btn fclose" onclick="filt(false)">Показать модели</button>
-  </aside>
-  <div class="fshade" id="fshade" onclick="filt(false)"></div>
-  <div>
-    <div class="coll" id="coll"></div>
-    <div class="toolbar"><button class="fbtn" onclick="filt(true)">⚙ Фильтры</button><span id="cnt"></span><label class="chk" style="margin:0"><input type="checkbox" id="turnkey"> Показать цену «под ключ»</label>
-      <select id="sort" style="padding:8px;border:1px solid var(--line);border-radius:8px"><option value="pop">Сначала популярные</option><option value="asc">Дешевле</option><option value="desc">Дороже</option></select></div>
-    <div class="grid" id="grid"></div>
-  </div>
-</div></div></section>
-
-<section id="services"><div class="wrap"><h2>Замер, доставка и установка</h2>
-<div class="services">
-  <div class="srv">Замер<b>0 ₽</b>Бесплатно по Ульяновску при заказе</div>
-  <div class="srv">Доставка<b>от 500 ₽</b>По городу за 1–2 дня, по области — по тарифу</div>
-  <div class="srv">Установка<b>от 2 500 ₽</b>Межкомнатная дверь под ключ</div>
-  <div class="srv">Вывоз старых дверей<b>от 300 ₽</b>Демонтаж и вывоз мусора</div>
-</div>
-<h2 style="margin-top:40px">Как мы работаем</h2>
-<div class="steps"><div class="step">Заявка на сайте или звонок</div><div class="step">Бесплатный замер</div><div class="step">Договор и предоплата</div><div class="step">Доставка</div><div class="step">Установка и оплата остатка</div></div>
+<section><div class="wrap try">
+  <div><h2>Откройте дверь и примерьте к стене</h2><p class="lead">Выберите цвет стены и откройте дверь — посмотрите, как модель смотрится в интерьере. Потом подберите свой вариант в каталоге.</p>
+    <div style="display:flex;gap:10px;margin-top:22px;flex-wrap:wrap"><button class="btn ghost" onclick="openP(MODELS[0].id)">Эта модель в каталоге</button><a class="btn dark" href="#catalog">Все двери</a></div></div>
+  <div><div class="stage" id="stage"><div class="plinth"></div><div class="floor"></div><div class="tframe"><div class="tleaf"><span class="h"></span></div></div></div>
+    <div class="walls">Стена: <span id="walls"></span><span id="wallN"></span><button class="btn dark" style="padding:9px 18px;margin-left:auto" id="openBtn" onclick="toggleDoor()">Открыть дверь</button></div></div>
 </div></section>
 
-<section id="apt"><div class="wrap"><div class="apt">
-  <div><h2>Двери на всю квартиру — посчитаем сразу</h2>
-    <table id="aptT"></table>
-    <button class="btn ghost" style="margin-top:12px" onclick="aptAdd()">+ Добавить проём</button></div>
-  <div><p style="color:var(--sec)">Итого под ключ с установкой</p><div class="sum" id="aptSum">0 ₽</div>
-    <p style="color:var(--sec);font-size:14px;margin:8px 0 16px">При заказе от 3 дверей — скидка 7% и бесплатный вывоз старых.</p>
-    <a class="btn" href="#zamer">Зафиксировать цену и вызвать замерщика</a>
-    <p style="font-size:13px;color:var(--sec);margin-top:10px">Или оплатите частями: <b id="aptMonth">0 ₽</b> в месяц на 6 месяцев</p></div>
-</div></div></section>
+<section style="padding-top:0"><div class="wrap">
+  <div class="shead"><h2>Что подбираем</h2><p class="lead">Межкомнатные двери — с ценами и расчётом комплекта. Входные, перегородки и панели подберёт менеджер под ваш проём.</p></div>
+  <div class="cats" id="cats"></div>
+  <div class="lbl" style="margin-top:26px">Быстрый подбор</div><div class="quick" id="quick"></div>
+</div></section>
 
-<section id="photo"><div class="wrap"><div class="photo">
-  <h2>Не знаете, какую дверь выбрать?</h2>
-  <p style="color:var(--sec);margin-bottom:14px">Пришлите фото проёма или комнаты — дизайнер подберёт 3 варианта под ваш пол и стены за 30 минут.</p>
-  <label class="btn" style="cursor:pointer">📷 Загрузить фото<input type="file" accept="image/*" style="display:none" onchange="toast('Демо: фото отправлено дизайнеру')"></label>
-  <a class="btn ghost" onclick="toast('Демо: откроется WhatsApp')">Написать в WhatsApp</a>
-  <a class="btn ghost" onclick="toast('Демо: запись на видеозвонок из шоурума')">Видеозвонок из шоурума</a>
-</div></div></section>
-
-<section id="works"><div class="wrap"><h2>Наши работы</h2><div class="works">
-  <div class="work">Фото установленной двери<br>(пришлёт заказчик)</div><div class="work">Фото работы<br>ЖК «…», Ульяновск</div><div class="work">Входная дверь<br>частный дом</div><div class="work">Межкомнатные<br>в квартире 3 комнаты</div>
-</div></div></section>
-
-<section id="reviews"><div class="wrap"><h2>Отзывы</h2><div class="reviews">
-  <div class="rev"><div class="st">★★★★★</div>Пример отзыва: замерщик приехал на следующий день, установили 4 двери за один день, всё аккуратно.<br><small>— Отзыв с Яндекс Карт</small></div>
-  <div class="rev"><div class="st">★★★★★</div>Пример отзыва: помогли подобрать цвет под ламинат, посчитали всё сразу с доборами.<br><small>— Отзыв с 2ГИС</small></div>
-  <div class="rev"><div class="st">★★★★★</div>Пример отзыва: входную дверь поставили за 3 часа, тёплая, без сквозняков.<br><small>— Отзыв с Авито</small></div>
-</div></div></section>
-
-<section id="quiz"><div class="wrap"><div class="quiz">
-  <div><h2>Подберём двери за 1 минуту</h2><p>Ответьте на 4 вопроса — пришлём 3 подходящие модели с ценой под ключ в WhatsApp или Telegram.</p></div>
-  <div class="qbox"><div id="qq">Какие двери нужны?</div><div class="qopts" id="qo"></div><div id="qstep" style="color:#9a958d;font-size:13px;margin-top:10px">Вопрос 1 из 4</div></div>
-</div></div></section>
-
-<section id="zamer"><div class="wrap"><div class="zamer">
-  <div><h2>Вызвать замерщика</h2><p style="color:var(--sec)">Перезвоним в течение 15 минут в рабочее время и согласуем удобное время замера.</p></div>
-  <form onsubmit="event.preventDefault();toast('Демо: заявка отправлена владельцу в Telegram');this.reset()">
-    <input placeholder="Ваше имя" required><input placeholder="Телефон" required><input placeholder="Адрес (улица, дом)">
-    <select><option>Межкомнатные</option><option>Входная</option><option>И то, и другое</option></select>
-    <label class="agree"><input type="checkbox" required> Я согласен на обработку персональных данных и с политикой конфиденциальности</label>
-    <button class="btn" style="width:100%">Записаться на замер</button>
-  </form>
-</div></div></section>
-
-<footer id="contacts"><div class="wrap foot">
-  <div><b>ДВЕРИ73</b>Ульяновск, ул. … (салон)<br>Пн–Сб 9:00–19:00<br>+7 (8422) 00-00-00 · WhatsApp · Telegram<br><br><small>ИП … ИНН … ОГРНИП … — реквизиты заказчика</small></div>
-  <div><b>Каталог</b><a href="#catalog">Межкомнатные</a><a href="#catalog">Входные</a><a href="#catalog">Фурнитура</a></div>
-  <div><b>Покупателям</b><a href="#services">Замер и установка</a><a href="#services">Доставка и оплата</a><a href="#quiz">Подбор двери</a></div>
-  <div><b>Документы</b><a>Публичная оферта</a><a>Политика конфиденциальности</a><a>Возврат и обмен</a></div>
-</div></footer>
-
-<div class="modal" id="modal"><div class="mbox"><span class="close" onclick="closeM()">×</span>
-  <div class="mimg" id="mimg"></div>
-  <div>
-    <small style="color:var(--sec)" id="mtype"></small><h2 id="mname" style="margin:4px 0 6px"></h2>
-    <div id="mstock" style="font-size:14px"></div>
-    <div class="opt"><h4>Цвет</h4><div class="chips colors" id="mcol"></div>
-      <h4>Размер полотна</h4><div class="chips" id="msize"></div>
-      <h4>Открывание</h4><div class="chips" id="mside"><span class="chip on" onclick="side(this)">Левое</span><span class="chip" onclick="side(this)">Правое</span></div>
-      <h4>Комплект «под ключ»</h4><div id="mkit"></div>
-      <h4>Примерить в интерьере: цвет стен</h4><div class="room" id="mwall"></div>
-      <h4>Пол</h4><div class="room" id="mfloor"></div>
+<section id="catalog" style="background:var(--bg2)"><div class="wrap">
+  <div class="shead"><h2>Каталог дверей</h2><p class="lead">Отмечайте понравившиеся и сравнивайте до трёх моделей. Цена — за полотно; полный комплект считается в карточке.</p></div>
+  <div class="shop">
+    <aside class="filters card" id="filters"></aside>
+    <div>
+      <div class="bar"><button class="btn dark fbtn" onclick="openF(true)">Фильтры</button>
+        <div class="search"><input id="q" placeholder="Модель, коллекция, покрытие" oninput="render()"><button class="btn dark" style="border-radius:0 999px 999px 0" onclick="render()">Найти</button></div>
+        <select id="sort" onchange="render()"><option value="pop">По коллекциям</option><option value="asc">Сначала дешевле</option><option value="desc">Сначала дороже</option></select></div>
+      <div class="found" id="found"></div><div class="grid" id="grid"></div>
     </div>
-    <div class="calc" id="mcalc"></div>
-    <div style="display:flex;gap:10px;margin-top:14px"><button class="btn" style="flex:1" onclick="addCart()">В корзину</button><button class="btn ghost" style="flex:1" onclick="location.hash='zamer';closeM()">Заказать замер</button></div>
-    <table class="char" id="mchar"></table>
   </div>
-  <div class="mbuy"><div><b id="mbuyP">0 ₽</b><small>под ключ</small></div><button class="btn" onclick="addCart()">В корзину</button></div>
-</div></div>
+</div></section>
+
+<section id="kit" class="dark"><div class="wrap">
+  <div class="shead"><h2>Как считается комплект</h2><p class="lead">Каждая часть — отдельной строкой по прайсу фабрики. Что нельзя посчитать точно, не превращается в ноль — помечаем «уточнит менеджер».</p></div>
+  <div class="kitg">
+    <div class="card"><svg viewBox="0 0 420 300" width="100%" aria-label="Схема комплекта двери">
+      <text x="70" y="296" font-size="11" fill="#8a7f73">вид спереди</text><text x="250" y="232" font-size="11" fill="#8a7f73">разрез стены сверху</text>
+      <rect class="part" data-p="nal" x="40" y="20" width="150" height="262" fill="#dcd0bf"/>
+      <rect class="part" data-p="box" x="55" y="32" width="120" height="250" fill="#c9b9a3"/>
+      <rect class="part" data-p="leaf" x="64" y="40" width="102" height="242" fill="#f6f2ec" stroke="#cbbfb0"/>
+      <rect x="78" y="58" width="74" height="90" fill="none" stroke="#d8cdbf"/><rect x="78" y="168" width="74" height="90" fill="none" stroke="#d8cdbf"/><rect x="150" y="160" width="12" height="4" rx="2" fill="#7b7066"/>
+      <g transform="translate(250 40)"><rect x="0" y="40" width="40" height="110" fill="#e9e3da" stroke="#cfc4b6"/><rect x="80" y="40" width="40" height="110" fill="#e9e3da" stroke="#cfc4b6"/>
+        <rect class="part" data-p="nal" x="-8" y="30" width="8" height="40" fill="#dcd0bf"/><rect class="part" data-p="nal" x="-8" y="120" width="8" height="40" fill="#dcd0bf"/>
+        <rect class="part" data-p="box" x="40" y="40" width="10" height="34" fill="#c9b9a3"/><rect class="part" data-p="dob" x="40" y="74" width="10" height="76" fill="#e2c69f"/>
+        <rect class="part" data-p="box" x="70" y="40" width="10" height="34" fill="#c9b9a3"/><rect class="part" data-p="dob" x="70" y="74" width="10" height="76" fill="#e2c69f"/>
+        <rect class="part" data-p="leaf" x="50" y="50" width="20" height="6" fill="#f6f2ec" stroke="#cbbfb0"/>
+        <text x="128" y="50" font-size="11" fill="#8a7f73">наличник</text><text x="128" y="110" font-size="11" fill="#8a7f73">добор —</text><text x="128" y="124" font-size="11" fill="#8a7f73">по толщине стены</text><text x="-6" y="22" font-size="11" fill="#8a7f73">коробка</text></g>
+    </svg>
+    <div class="parts" id="parts"></div><div class="ptext" id="ptext"></div></div>
+    <div class="card est" id="example"></div>
+  </div>
+</div></section>
+
+<section id="works"><div class="wrap">
+  <div class="shead"><h2>Наши работы</h2><a class="btn ghost" href="#works">Все фото</a></div>
+  <div class="works"><div class="work">Фото объекта: ЖК «…», 3 двери</div><div class="work">Скрытая дверь под покраску</div><div class="work">Входная дверь, частный дом</div><div class="work">Эмаль, коллекция «Неоклассика»</div></div>
+</div></section>
+
+<section id="steps" style="background:var(--bg2)"><div class="wrap">
+  <h2 style="margin-bottom:30px">Подбор и замер</h2>
+  <div class="steps">
+    <div class="st"><b>1</b><h4>Подбор</h4><p>В каталоге: фильтры по покрытию, цвету и цене, сравнение моделей. Или в салоне.</p></div>
+    <div class="st"><b>2</b><h4>Бесплатный замер</h4><p>Замерщик проверит проёмы и толщину стен — по ним определяются размер полотна и доборы.</p></div>
+    <div class="st"><b>3</b><h4>Расчёт и договор</h4><p>Менеджер уточнит комплектацию, фурнитуру и стоимость.</p></div>
+    <div class="st"><b>4</b><h4>Заказ на фабрике</h4><p>Сроки изготовления зависят от модели и покрытия.</p></div>
+    <div class="st"><b>5</b><h4>Доставка и монтаж</h4><p>Отдельные услуги — по тарифам ниже.</p></div>
+  </div>
+  <div class="cta card"><div><h3>Не знаете размеры проёма?</h3><p>Замер бесплатный по Ульяновску и Ульяновской области.</p></div><a class="btn dark" href="#contacts">Записаться на замер</a></div>
+  <div class="cta card" style="background:var(--card);border-color:var(--line);margin-top:12px"><div><h3>Оформим заказ у вас дома</h3><p>Менеджер приедет с замерщиком и привезёт образцы цветов, каталоги и срезы дверей — выберете цвет при своём освещении.</p></div><a class="btn" href="#contacts">Вызвать менеджера</a></div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <div class="shead"><h2>Доставка и монтаж</h2><p class="lead">В расчёте услуги показываются отдельно от стоимости дверей.</p></div>
+  <div class="srv"><div class="card"><small>Замер</small><b>Бесплатно</b><small>по Ульяновску и области</small></div><div class="card"><small>Монтаж</small><b>от 4 500 ₽</b><small>за дверь</small></div>
+    <div class="card"><small>Доставка по городу</small><b>1 500 ₽</b><small>за доставку</small></div><div class="card"><small>За город</small><b>50 ₽/км</b><small>от границы города</small></div><div class="card"><small>Подъём</small><b>100–350 ₽</b><small>за этаж, по ставке менеджера</small></div></div>
+  <p class="note">Тарифы — пример, заменяются на тарифы салона.</p>
+</div></section>
+
+<section style="background:var(--bg2)"><div class="wrap faq">
+  <h2 style="margin-bottom:16px">Ответы на вопросы</h2><div id="faq"></div>
+</div></section>
+
+<section id="contacts"><div class="wrap contacts">
+  <div class="card"><h3>Салон и контакты</h3><dl><dt>Адрес</dt><dd>г. Ульяновск, ул. …, салон «…»</dd><dt>Режим работы</dt><dd>Пн–Сб 9:00–19:00, Вс 9:00–17:00</dd><dt>Телефон</dt><dd>+7 (8422) 00-00-00 · WhatsApp · Telegram</dd></dl>
+    <div style="display:flex;gap:8px;margin-top:16px"><span class="pill">Яндекс Карты</span><span class="pill">2ГИС</span></div></div>
+  <div class="card"><h3 style="font-size:28px">Записаться на замер</h3>
+    <div class="form"><input placeholder="Ваше имя" id="fn"><input placeholder="Телефон" id="fp" inputmode="tel"><select><option>Межкомнатные двери</option><option>Входная дверь</option><option>Скрытые двери</option><option>Перегородки</option></select>
+      <label class="agree"><input type="checkbox" id="fa"> Согласен на обработку персональных данных и с политикой конфиденциальности</label>
+      <button class="btn" onclick="sendForm()">Записаться на замер</button></div></div>
+</div></section>
+
+<footer><div class="wrap"><div class="ft">
+  <div><b>Двери73</b>г. Ульяновск, ул. …<br>+7 (8422) 00-00-00</div>
+  <div><b>Каталог</b><a href="#catalog">Межкомнатные</a><a href="#catalog">Скрытые</a><a href="#catalog">Входные</a></div>
+  <div><b>Покупателям</b><a href="#kit">Расчёт комплекта</a><a href="#steps">Бесплатный замер</a><a href="#services">Доставка и монтаж</a></div>
+  <div><b>Документы</b><a href="#">Публичная оферта</a><a href="#">Политика конфиденциальности</a><a href="#">Возврат и обмен</a></div>
+</div><div class="legal">Продавец: ИП … ИНН … ОГРНИП … Цены на сайте — розничные по прайсам фабрик; расчёт комплекта предварительный, окончательную сумму называет менеджер после замера. Демо-макет.</div></div></footer>
+
+<div class="mbar"><a href="tel:+78422000000"><span>☎</span>Звонок</a><a href="#catalog"><span>▦</span>Каталог</a><a href="#contacts"><span>📐</span>Замер</a><a href="#" onclick="openCart();return false"><span>🛒</span>Корзина</a></div>
+
+<div class="ov" id="ov" onclick="if(event.target===this)closeP()"><div class="pm" id="pm"></div></div>
+<div class="shade" id="shade" onclick="closeAll()"></div>
+<div class="dr" id="cart"><div class="hd2"><h3>Корзина и расчёт</h3><button class="x" style="position:static" onclick="closeAll()">×</button></div><div class="bd" id="cartB"></div><div class="ft2" id="cartF"></div></div>
+<div class="cmpbar" id="cmpbar"><span id="cmpT"></span><button class="btn" style="padding:9px 16px" onclick="showCmp()">Сравнить</button><button class="btn ghost" style="padding:9px 14px;color:#fff;border-color:#776b60" onclick="cmp.clear();sync()">×</button></div>
 <div class="toast" id="toast"></div>
-<div class="cmpbar" id="cmpbar"><span id="cmpTxt"></span><button class="btn" style="padding:8px 14px" onclick="showCmp()">Сравнить</button></div>
-<div class="modal" id="cmpM"><div class="mbox" style="display:block"><span class="close" onclick="cmpM.classList.remove('on')">×</span><h2>Сравнение</h2><div id="cmpBody" style="overflow:auto"></div></div></div>
-<nav class="mbar"><a href="tel:+70000000000">📞<br>Звонок</a><a onclick="toast('Демо: WhatsApp')">💬<br>WhatsApp</a><a href="#catalog">🚪<br>Каталог</a><a href="#zamer">📐<br>Замер</a><a onclick="toast('Корзина: '+cart+' шт.')">🛒<br>Корзина</a></nav>
 
 <script>
-const COLORS={"Белый":"#f4f2ee","Беленый дуб":"#d9cfc0","Грей":"#8d8a85","Венге":"#4a3a30","Орех":"#8a5a3a","Графит":"#3b3d40","Антрацит":"#2b2b2d"};
-const P=[
- {id:1,name:"Тренд 1",type:"Межкомнатная",mat:"Экошпон",glass:"Глухая",price:6900,old:8200,colors:["Беленый дуб","Грей","Венге"],stock:true,hit:"Хит"},
- {id:2,name:"Тренд 2 ПО",type:"Межкомнатная",mat:"Экошпон",glass:"Со стеклом",price:7400,colors:["Беленый дуб","Белый","Орех"],stock:true},
- {id:3,name:"Неоклассика Э1",type:"Межкомнатная",mat:"Эмаль",glass:"Глухая",price:12900,colors:["Белый","Графит"],stock:false,hit:"Новинка"},
- {id:4,name:"Неоклассика Э2 ПО",type:"Межкомнатная",mat:"Эмаль",glass:"Со стеклом",price:13900,colors:["Белый","Грей"],stock:true},
- {id:5,name:"Сканди",type:"Межкомнатная",mat:"ПВХ",glass:"Глухая",price:5200,old:5900,colors:["Белый","Беленый дуб"],stock:true,hit:"Цена"},
- {id:6,name:"Лофт 3",type:"Межкомнатная",mat:"Экошпон",glass:"Со стеклом",price:8300,colors:["Графит","Антрацит","Орех"],stock:true},
- {id:7,name:"Классика массив",type:"Межкомнатная",mat:"Массив",glass:"Глухая",price:21500,colors:["Орех","Венге"],stock:false},
- {id:8,name:"Термо 3К",type:"Входная",mat:"Металл",glass:"Глухая",price:32900,colors:["Антрацит","Беленый дуб"],stock:true,hit:"Для дома"},
- {id:9,name:"Сити 2",type:"Входная",mat:"Металл",glass:"Глухая",price:18900,old:21000,colors:["Графит","Венге"],stock:true}
+const $=id=>document.getElementById(id);
+const fmt=n=>Math.round(n).toLocaleString('ru-RU')+' ₽';
+// ---------- данные (пример; на сайте — из прайсов фабрик через админку) ----------
+const PVC_FREE=[['белый','#f4f3ef'],['белый снег','#fbfbf8'],['бетон светлый','#cfccc6'],['капучино','#c7b29a'],['клён айс','#e7e2d6'],['дуб беловежский','#c9b597'],['пэт молочный','#efe8da']];
+const PVC_PAID=[['лофт графит','#4a4846'],['керамик олива','#8c8f73'],['керамик пыльная роза','#c9a59b'],['орех классический','#7a5638'],['бакаут тёмный','#5a4030'],['мадейра янтарь','#b07a45'],['велюр небесный','#a9bcc6'],['керамик грейдж','#a89e92'],['лиственница сибирская','#d7c29c']];
+const ENA_FREE=[['белая эмаль','#f6f5f1'],['слоновая кость','#efe6d3'],['RAL 9010','#f3f0e6']];
+const ENA_PAID=[['серый агат','#9a9a96'],['графит','#3f3f3f'],['шалфей','#9aa58f'],['пыльная роза','#cfaaa2'],['кашемир','#d8cbb8'],['любой RAL под заказ','#c8b6a0']];
+const MET=[['чёрный муар','#3b3632'],['антик медь','#6d4c36'],['графит','#4a4846']];
+const SURCH={'ПВХ':0.06,'Эмаль':0.12,'Металл':0};
+const COLL=[
+ {c:'Линия',cat:'Межкомнатные',cov:['ПВХ','Эмаль'],base:11900,st:'line',n:4,glass:[0,1,0,1]},
+ {c:'Неоклассика',cat:'Межкомнатные',cov:['Эмаль'],base:18900,st:'p2',n:4,glass:[0,1,0,1]},
+ {c:'Скандинавия',cat:'Межкомнатные',cov:['ПВХ'],base:8900,st:'flat',n:3,glass:[0,1,0]},
+ {c:'Лофт',cat:'Межкомнатные',cov:['ПВХ'],base:10500,st:'loft',n:3,glass:[1,1,0]},
+ {c:'Арка',cat:'Межкомнатные',cov:['Эмаль','ПВХ'],base:16500,st:'arch',n:3,glass:[0,1,0]},
+ {c:'Классика',cat:'Межкомнатные',cov:['ПВХ'],base:13200,st:'p3',n:3,glass:[0,1,0]},
+ {c:'Инвизибл',cat:'Скрытые',cov:['Эмаль'],base:24900,st:'hidden',n:2,glass:[0,0]},
+ {c:'Термо',cat:'Входные',cov:['Металл'],base:32900,st:'entry',n:2,glass:[0,0]},
+ {c:'Сити',cat:'Входные',cov:['Металл'],base:21900,st:'entry2',n:2,glass:[0,0]},
 ];
-const SIZES=["60×200","70×200","80×200","90×200"];
-const KIT=[["Коробка",1800],["Наличники (комплект)",1600],["Доборы",1200],["Ручка и замок",1500],["Петли",700],["Установка",2500]];
-function door(color,glass,type,w=120,h=230){const c=COLORS[color]||"#d9cfc0";const dark=type==="Входная";
- return `<svg width="${w}" height="${h}" viewBox="0 0 120 230"><rect x="4" y="4" width="112" height="222" rx="3" fill="#bdb6aa"/><rect x="10" y="10" width="100" height="212" rx="2" fill="${c}" stroke="rgba(0,0,0,.15)"/>
- ${glass==="Со стеклом"?`<rect x="24" y="26" width="72" height="110" rx="2" fill="#cfe1ea" opacity=".85"/><rect x="24" y="150" width="72" height="56" rx="2" fill="none" stroke="rgba(0,0,0,.18)"/>`:`<rect x="24" y="26" width="72" height="80" rx="2" fill="none" stroke="rgba(0,0,0,.18)"/><rect x="24" y="118" width="72" height="88" rx="2" fill="none" stroke="rgba(0,0,0,.18)"/>`}
- ${dark?`<rect x="22" y="22" width="76" height="186" rx="3" fill="none" stroke="rgba(255,255,255,.25)"/>`:""}
- <rect x="94" y="112" width="12" height="4" rx="2" fill="#7a7468"/><circle cx="98" cy="124" r="2.2" fill="#7a7468"/></svg>`}
-const fmt=n=>n.toLocaleString("ru-RU")+" ₽";
-document.getElementById("heroArt").innerHTML=door("Беленый дуб","Со стеклом","Межкомнатная",150,288)+door("Графит","Глухая","Межкомнатная",150,288)+door("Антрацит","Глухая","Входная",150,288);
-document.getElementById("cats").innerHTML=[["Межкомнатные","Экошпон, эмаль, ПВХ","Беленый дуб","Со стеклом","Межкомнатная"],["Входные","В квартиру и дом","Антрацит","Глухая","Входная"],["Скрытые и раздвижные","Под заказ","Белый","Глухая","Межкомнатная"],["Фурнитура","Ручки, петли, замки","Грей","Глухая","Межкомнатная"]]
- .map(c=>`<div class="cat" onclick="location.hash='catalog'">${door(c[2],c[3],c[4],60,115)}<h3>${c[0]}</h3><small>${c[1]}</small></div>`).join("");
-const KITSUM=()=>KIT.reduce((s,k)=>s+k[1],0);
-let curColl="Все";const cmpSet=new Set();
-const COLLS=["Все",...new Set(P.map(p=>p.name.split(" ")[0]))];
-function drawColl(){coll.innerHTML=COLLS.map(c=>`<span class="chip${c===curColl?" on":""}" onclick="curColl='${c}';drawColl();render()">${c==="Все"?"Все коллекции":c}</span>`).join("")}
-function render(){const f={};document.querySelectorAll("[data-f]").forEach(i=>{(f[i.dataset.f]=f[i.dataset.f]||[]);if(i.checked)f[i.dataset.f].push(i.value)});
- const max=+pmax.value,st=stock.checked,tk=turnkey.checked;pv.textContent=max.toLocaleString("ru-RU");
- let list=P.filter(p=>f.type.includes(p.type)&&f.mat.includes(p.mat)&&f.glass.includes(p.glass)&&p.price<=max&&(!st||p.stock)&&(curColl==="Все"||p.name.startsWith(curColl)));
- if(sort.value==="asc")list.sort((a,b)=>a.price-b.price);if(sort.value==="desc")list.sort((a,b)=>b.price-a.price);
- cnt.textContent=`Найдено моделей: ${list.length}`;
- grid.innerHTML=list.length?list.map(p=>`<div class="prod" onclick="openM(${p.id})"><div class="img">${p.hit?`<span class="tag">${p.hit}</span>`:""}${door(p.colors[0],p.glass,p.type)}</div>
- <h3>${p.name}</h3><div class="meta">${p.type} · ${p.mat} · ${p.glass} · ${p.stock?"в наличии в Ульяновске":"под заказ 7–14 дней"}</div>
- <div class="dots">${p.colors.map(c=>`<i style="background:${COLORS[c]}" title="${c}"></i>`).join("")}</div>
- <div class="price">${tk?"под ключ "+fmt(p.price+KITSUM()):"от "+fmt(p.price)}${!tk&&p.old?`<s>${fmt(p.old)}</s>`:""}</div>
- <div style="font-size:12px;color:var(--sec)">или ${fmt(Math.round((p.price+KITSUM())/6))}/мес частями</div>
- <label class="cmp" onclick="event.stopPropagation()"><input type="checkbox" ${cmpSet.has(p.id)?"checked":""} onchange="cmpToggle(${p.id},this.checked)"> Сравнить</label>
- <span class="btn" style="margin-top:12px">Подробнее и примерить</span></div>`).join(""):"<p>Ничего не найдено — измените фильтры.</p>"}
-function cmpToggle(id,on){on?cmpSet.add(id):cmpSet.delete(id);cmpbar.style.display=cmpSet.size?"flex":"none";cmpTxt.textContent=`В сравнении: ${cmpSet.size}`}
-function showCmp(){const L=P.filter(p=>cmpSet.has(p.id));const rows=[["","name"],["Тип","type"],["Покрытие","mat"],["Остекление","glass"]];
- cmpBody.innerHTML=`<table class="char" style="font-size:14px;color:var(--txt)"><tr><td></td>${L.map(p=>`<td>${door(p.colors[0],p.glass,p.type,70,134)}</td>`).join("")}</tr>${rows.map(r=>`<tr><td><b>${r[0]}</b></td>${L.map(p=>`<td>${p[r[1]]}</td>`).join("")}</tr>`).join("")}
- <tr><td><b>Цена полотна</b></td>${L.map(p=>`<td>${fmt(p.price)}</td>`).join("")}</tr><tr><td><b>Под ключ</b></td>${L.map(p=>`<td>${fmt(p.price+KITSUM())}</td>`).join("")}</tr>
- <tr><td><b>Наличие</b></td>${L.map(p=>`<td>${p.stock?"в наличии":"под заказ"}</td>`).join("")}</tr></table>`;cmpM.classList.add("on")}
-document.querySelectorAll(".filters input,#turnkey,#sort").forEach(i=>i.addEventListener("input",render));drawColl();render();
-const WALLS={"Светлые":"#efe9df","Серые":"#c9c7c2","Бежевые":"#e2d3bd","Тёмные":"#4b4a47","Зелёные":"#b9c4b0"},FLOORS={"Светлый ламинат":"#d8c3a0","Дуб":"#a7835a","Тёмный":"#5b4636","Плитка серая":"#9a9893"};
-let wall="Светлые",floor="Дуб";
-function room(){mimg.style.background=`linear-gradient(to bottom, ${WALLS[wall]} 0 calc(100% - 70px), ${FLOORS[floor]} calc(100% - 70px) 100%)`;
- mwall.innerHTML=Object.keys(WALLS).map(w=>`<span class="chip${w===wall?" on":""}" onclick="wall='${w}';room()">${w}</span>`).join("");
- mfloor.innerHTML=Object.keys(FLOORS).map(w=>`<span class="chip${w===floor?" on":""}" onclick="floor='${w}';room()">${w}</span>`).join("")}
-const APT=[{room:"Спальня",id:1},{room:"Детская",id:1},{room:"Санузел",id:5}];
-function aptDraw(){aptT.innerHTML=`<tr><td><b>Проём</b></td><td><b>Модель</b></td><td><b>Цена под ключ</b></td><td></td></tr>`+APT.map((a,i)=>`<tr><td><input value="${a.room}" onchange="APT[${i}].room=this.value"></td>
- <td><select onchange="APT[${i}].id=+this.value;aptDraw()">${P.filter(p=>p.type==="Межкомнатная").map(p=>`<option value="${p.id}" ${p.id===a.id?"selected":""}>${p.name} — ${fmt(p.price)}</option>`).join("")}</select></td>
- <td>${fmt(P.find(p=>p.id===a.id).price+KITSUM())}</td><td><a style="cursor:pointer;color:var(--sec)" onclick="APT.splice(${i},1);aptDraw()">✕</a></td></tr>`).join("");
- let s=APT.reduce((t,a)=>t+P.find(p=>p.id===a.id).price+KITSUM(),0);if(APT.length>=3)s=Math.round(s*0.93);aptSum.textContent=fmt(s);aptMonth.textContent=fmt(Math.round(s/6))}
-function aptAdd(){APT.push({room:"Комната",id:2});aptDraw()}aptDraw();
-let cur,sel,cart=0;
-function openM(id){cur=P.find(p=>p.id===id);sel={color:cur.colors[0],size:SIZES[1],kit:new Set(KIT.map(k=>k[0]))};
- mtype.textContent=cur.type+" · "+cur.mat;mname.textContent=cur.name;mstock.innerHTML=cur.stock?"<span style='color:#2e7d32'>● В наличии</span>":"<span style='color:var(--acc)'>● Под заказ 7–14 дней</span>";
- mcol.innerHTML=cur.colors.map(c=>`<span class="chip${c===sel.color?" on":""}" title="${c}" style="background:${COLORS[c]}" onclick="sel.color='${c}';upd()"></span>`).join("");
- msize.innerHTML=SIZES.map(s=>`<span class="chip${s===sel.size?" on":""}" onclick="sel.size='${s}';upd()">${s}</span>`).join("");
- mkit.innerHTML=KIT.map(k=>`<label class="chk"><input type="checkbox" checked onchange="this.checked?sel.kit.add('${k[0]}'):sel.kit.delete('${k[0]}');upd()"> ${k[0]} — ${fmt(k[1])}</label>`).join("");
- mchar.innerHTML=`<tr><td>Покрытие</td><td>${cur.mat}</td></tr><tr><td>Остекление</td><td>${cur.glass}</td></tr><tr><td>Толщина полотна</td><td>${cur.type==="Входная"?"80 мм":"38 мм"}</td></tr><tr><td>Гарантия</td><td>1 год на полотно, 2 года на монтаж</td></tr>`;
- upd();room();modal.classList.add("on")}
-function upd(){mimg.innerHTML=door(sel.color,cur.glass,cur.type,210,400);const sd=document.querySelector('#mside .chip.on');if(sd&&sd.textContent==='Правое')mimg.querySelector('svg').style.transform='scaleX(-1)';
- document.querySelectorAll("#mcol .chip").forEach(c=>c.classList.toggle("on",c.title===sel.color));
- document.querySelectorAll("#msize .chip").forEach(c=>c.classList.toggle("on",c.textContent===sel.size));
- const big=sel.size==="90×200"?800:0;let tot=cur.price+big,rows=`<div><span>Полотно «${cur.name}», ${sel.color}, ${sel.size}</span><span>${fmt(cur.price+big)}</span></div>`;
- KIT.forEach(k=>{if(sel.kit.has(k[0])){tot+=k[1];rows+=`<div><span>${k[0]}</span><span>${fmt(k[1])}</span></div>`}});
- mbuyP.textContent=fmt(tot);mcalc.innerHTML=rows+`<div class="tot"><span>Итого под ключ</span><span>${fmt(tot)}</span></div><div style="color:var(--sec)"><span>Частями на 6 мес.</span><span>${fmt(Math.round(tot/6))}/мес</span></div>`}
-function side(el){document.querySelectorAll("#mside .chip").forEach(c=>c.classList.toggle("on",c===el));mimg.querySelector("svg").style.transform=el.textContent==="Правое"?"scaleX(-1)":"none"}
-function filt(on){document.querySelector(".filters").classList.toggle("open",on);fshade.classList.toggle("on",on)}
-function closeM(){modal.classList.remove("on")}
-modal.addEventListener("click",e=>{if(e.target===modal)closeM()});
-function addCart(){cart++;cartN.textContent=cart;closeM();toast("Добавлено в корзину")}
-function toast(t){const x=document.getElementById("toast");x.textContent=t;x.style.display="block";clearTimeout(x._t);x._t=setTimeout(()=>x.style.display="none",2200)}
-const Q=[["Какие двери нужны?",["Межкомнатные","Входная","Обе","Не знаю"]],["Сколько дверей?",["1","2–3","4–6","Больше 6"]],["Какой стиль?",["Современный","Классика","Лофт","Сканди"]],["Бюджет за дверь под ключ?",["до 12 000 ₽","12–20 000 ₽","20–35 000 ₽","Не важно"]]];
-let qi=0;function q(){if(qi>=Q.length){qq.textContent="Готово! Оставьте телефон — пришлём 3 модели с ценой под ключ.";qo.innerHTML=`<input placeholder="Телефон" style="grid-column:1/3;padding:12px;border-radius:10px;border:0"><button style="grid-column:1/3;background:var(--acc)" onclick="toast('Демо: подборка отправлена');qi=0;q()">Получить подборку</button>`;qstep.textContent="";return}
- qq.textContent=Q[qi][0];qo.innerHTML=Q[qi][1].map(o=>`<button onclick="qi++;q()">${o}</button>`).join("");qstep.textContent=`Вопрос ${qi+1} из ${Q.length}`}q();
+const MODELS=[];
+COLL.forEach((k,ci)=>{for(let i=0;i<k.n;i++){const g=!!k.glass[i];const pal=palette(k.cov[0]);MODELS.push({id:'m'+ci+'_'+i,name:k.c+' '+(i+1)+(g?' ДО':' ДГ'),coll:k.c,cat:k.cat,cov:k.cov,st:k.st,glass:g,
+ price:Math.round((k.base+i*900+(g?1400:0))/10)*10,tag:i===0&&ci<3?['Хит','Новинка','Цена'][ci]:'',stock:(ci+i)%3!==0,
+ col:pal.free.concat(pal.paid)[(ci*2+i)%Math.min(5,pal.free.length+pal.paid.length)][1]})}});
+const CATS=[['Межкомнатные','#efe9df','p2'],['Скрытые','#e8e3db','hidden'],['Входные','#3b3632','entry'],['Перегородки','#d7dde0','loft'],['Стеновые панели','#c9a77f','line']];
+const WIDTHS=[600,700,800,900];const WSUR={400:.25,500:.15,600:0,700:0,800:0,900:.1,1000:.25};
+const KIT={box:{n:3,p:1260,name:'Коробка телескоп 31×75×2100'},nal:{n:5,p:850,name:'Наличник телескоп 10×80×2200'},
+  dob:[[100,970],[150,1290],[200,1690]],fit:[['handle','Ручка',1900],['latch','Защёлка магнитная',1100],['hinge','Петли, 2 шт',1300]]};
+const QUICK=[['Белые двери',m=>m.cat!=='Входные'&&!/графит|муар/.test(m.colName||''),'#f6f5f1'],['Под дерево',m=>m.cov.includes('ПВХ'),'#b58b62'],['Тёмные',m=>m.cat==='Входные'||m.st==='loft','#3f3d3b'],['В эмали',m=>m.cov.includes('Эмаль'),'#efe6d3'],['Со стеклом',m=>m.glass,'#c9d8de'],['Скрытые двери',m=>m.cat==='Скрытые','#e8e3db']];
+function palette(cov){return cov==='ПВХ'?{free:PVC_FREE,paid:PVC_PAID}:cov==='Эмаль'?{free:ENA_FREE,paid:ENA_PAID}:{free:MET,paid:[]}}
+// ---------- рисунок двери ----------
+function door(c,st,glass,w=120,h=230){const ln='rgba(0,0,0,.13)',gl='#cbdbe0',lw='rgba(255,255,255,.13)';let d='';
+ const fw=w+16,fh=h+8;
+ if(st==='line'){for(let i=1;i<5;i++)d+=`<line x1="${w*.2}" x2="${w*.8}" y1="${h*i/5}" y2="${h*i/5}" stroke="${ln}"/>`;if(glass)d+=`<rect x="${w*.2}" y="${h*.08}" width="${w*.6}" height="${h*.5}" fill="${gl}" opacity=".85"/>`}
+ else if(st==='p2'){d+=`<rect x="${w*.16}" y="${h*.07}" width="${w*.68}" height="${h*.4}" fill="${glass?gl:'none'}" stroke="${ln}" stroke-width="2"/><rect x="${w*.16}" y="${h*.53}" width="${w*.68}" height="${h*.4}" fill="none" stroke="${ln}" stroke-width="2"/>`}
+ else if(st==='p3'){[0.06,0.38,0.68].forEach((y,i)=>d+=`<rect x="${w*.16}" y="${h*y}" width="${w*.68}" height="${h*.27}" fill="${glass&&i<2?gl:'none'}" stroke="${ln}" stroke-width="2"/>`)}
+ else if(st==='flat'){if(glass)d+=`<rect x="${w*.42}" y="${h*.08}" width="${w*.16}" height="${h*.84}" fill="${gl}"/>`}
+ else if(st==='loft'){d+=`<rect x="${w*.12}" y="${h*.05}" width="${w*.76}" height="${h*.9}" fill="${glass?gl:'none'}" stroke="${ln}"/>`;for(let i=1;i<4;i++)d+=`<line x1="${w*.12}" x2="${w*.88}" y1="${h*(.05+.9*i/4)}" y2="${h*(.05+.9*i/4)}" stroke="#2f2d2b" stroke-width="3"/>`}
+ else if(st==='arch'){d+=`<path d="M${w*.18} ${h*.55}V${h*.2}a${w*.32} ${w*.32} 0 0 1 ${w*.64} 0V${h*.55}Z" fill="${glass?gl:'none'}" stroke="${ln}" stroke-width="2"/><rect x="${w*.18}" y="${h*.62}" width="${w*.64}" height="${h*.3}" fill="none" stroke="${ln}" stroke-width="2"/>`}
+ else if(st==='entry'){d+=`<rect x="${w*.12}" y="${h*.05}" width="${w*.76}" height="${h*.9}" fill="none" stroke="${lw}" stroke-width="2"/><rect x="${w*.2}" y="${h*.12}" width="${w*.6}" height="${h*.76}" fill="none" stroke="${lw}"/>`}
+ else if(st==='entry2'){for(let i=1;i<8;i++)d+=`<line x1="${w*.15}" x2="${w*.85}" y1="${h*i/8}" y2="${h*i/8}" stroke="${lw}"/>`}
+ const dk=st.startsWith('entry');const hnd=dk?`<rect x="${w*.84}" y="${h*.45}" width="5" height="24" rx="2" fill="#c8c0b4"/>`:`<rect x="${w*.78}" y="${h*.5}" width="${w*.14}" height="4" rx="2" fill="#7b7066"/>`;
+ const frame=st==='hidden'?c:'#e9e2d8';
+ return `<svg width="${fw}" height="${fh}" viewBox="-8 -8 ${fw} ${fh}"><rect x="-8" y="-8" width="${fw}" height="${fh}" fill="${frame}" stroke="rgba(0,0,0,.06)"/><rect width="${w}" height="${h}" fill="${c}" stroke="rgba(0,0,0,.1)"/>${d}${hnd}</svg>`}
+// ---------- состояние ----------
+const fav=new Set(),cmp=new Set();let cart=[];const F={cat:new Set(),cov:new Set(),glass:'all',price:'all',quick:null,fav:false};
+function toast(t){const e=$('toast');e.textContent=t;e.style.display='block';clearTimeout(window._tt);window._tt=setTimeout(()=>e.style.display='none',2600)}
+// ---------- примерка ----------
+const WALLS=[['Тёплый беж','#e9dfd1'],['Шалфей','#b9c1aa'],['Голубой туман','#b9c7cf'],['Терракота','#c99a82'],['Графит','#5a5856']];
+function setWall(i){$('stage').style.background=WALLS[i][1];$('wallN').textContent=WALLS[i][0];[...$('walls').children].forEach((e,j)=>e.classList.toggle('on',i===j))}
+$('walls').innerHTML=WALLS.map((w,i)=>`<span class="sw" style="background:${w[1]}" title="${w[0]}" onclick="setWall(${i})"></span>`).join('');setWall(0);
+function toggleDoor(){const s=$('stage');s.classList.toggle('open');$('openBtn').textContent=s.classList.contains('open')?'Закрыть дверь':'Открыть дверь'}
+// ---------- категории ----------
+$('cats').innerHTML=CATS.map(([n,c,st])=>{const cnt=MODELS.filter(m=>m.cat===n).length;return `<div class="card cat" onclick="pickCat('${n}')"><div class="im">${door(c,st,n==='Перегородки',58,118)}</div><div class="tx"><b>${n}</b><small>${cnt?cnt+' моделей в макете':'подберёт менеджер'}</small></div></div>`}).join('');
+$('quick').innerHTML=QUICK.map((q,i)=>`<div class="card qk" onclick="pickQuick(${i})"><span class="sq" style="background:${q[2]}"></span><span><b>${q[0]}</b><small>${MODELS.filter(q[1]).length} моделей</small></span></div>`).join('');
+function goCat(){$('catalog').scrollIntoView()}
+function pickCat(n){resetF(true);if(['Межкомнатные','Скрытые','Входные'].includes(n))F.cat.add(n);else{toast(n+': подберёт менеджер под ваш проём — оставьте заявку на замер');return}drawF();render();goCat()}
+function pickQuick(i){resetF(true);F.quick=i;drawF();render();goCat()}
+// ---------- фильтры ----------
+const PR=[['all','Любая',()=>true],['a','до 10 000 ₽',p=>p<10000],['b','10–20 тыс. ₽',p=>p>=10000&&p<20000],['c','20–30 тыс. ₽',p=>p>=20000&&p<30000],['d','от 30 000 ₽',p=>p>=30000]];
+function base(skip){return MODELS.filter(m=>(skip==='cat'||!F.cat.size||F.cat.has(m.cat))&&(skip==='cov'||!F.cov.size||m.cov.some(c=>F.cov.has(c)))&&(skip==='glass'||F.glass==='all'||(F.glass==='g')===m.glass)&&(skip==='price'||PR.find(p=>p[0]===F.price)[2](m.price))&&(F.quick===null||QUICK[F.quick][1](m))&&(!F.fav||fav.has(m.id)))}
+function drawF(){const cnt=(skip,fn)=>base(skip).filter(fn).length;
+ $('filters').innerHTML=`<h4>Категория</h4>${['Межкомнатные','Скрытые','Входные'].map(c=>`<label class="fl"><span><input type="checkbox" ${F.cat.has(c)?'checked':''} onchange="tg(F.cat,'${c}')">${c}</span><small>${cnt('cat',m=>m.cat===c)}</small></label>`).join('')}
+ <h4>Покрытие</h4>${['ПВХ','Эмаль','Металл'].map(c=>`<label class="fl"><span><input type="checkbox" ${F.cov.has(c)?'checked':''} onchange="tg(F.cov,'${c}')">${c}</span><small>${cnt('cov',m=>m.cov.includes(c))}</small></label>`).join('')}
+ <h4>Остекление</h4>${[['all','Все'],['n','Глухие'],['g','Со стеклом']].map(([v,t])=>`<label class="fl"><span><input type="radio" name="gl" ${F.glass===v?'checked':''} onchange="F.glass='${v}';drawF();render()">${t}</span><small>${cnt('glass',m=>v==='all'||(v==='g')===m.glass)}</small></label>`).join('')}
+ <h4>Цена, полотно</h4>${PR.map(([v,t,f])=>`<label class="fl"><span><input type="radio" name="pr" ${F.price===v?'checked':''} onchange="F.price='${v}';drawF();render()">${t}</span><small>${cnt('price',m=>f(m.price))}</small></label>`).join('')}
+ ${F.quick!==null?`<h4>Быстрый подбор</h4><span class="pill on" onclick="F.quick=null;drawF();render()">${QUICK[F.quick][0]} ×</span>`:''}
+ ${F.fav?`<h4>Показано</h4><span class="pill on" onclick="F.fav=false;drawF();render()">Избранное ×</span>`:''}
+ <div style="display:grid;gap:8px;margin-top:18px"><button class="btn fbtn" onclick="openF(false)">Показать <span id="fcnt"></span></button><button class="btn ghost" onclick="resetF()">Сбросить фильтры</button></div>`}
+function tg(s,v){s.has(v)?s.delete(v):s.add(v);drawF();render()}
+function resetF(quiet){F.cat.clear();F.cov.clear();F.glass='all';F.price='all';F.quick=null;F.fav=false;$('q').value='';if(!quiet){drawF();render()}}
+function openF(on){$('filters').classList.toggle('on',on);$('shade').classList.toggle('on',on)}
+function render(){const s=$('q').value.trim().toLowerCase();let L=base().filter(m=>!s||(m.name+' '+m.coll+' '+m.cov.join(' ')+' '+m.cat).toLowerCase().includes(s));
+ const o=$('sort').value;if(o==='asc')L.sort((a,b)=>a.price-b.price);if(o==='desc')L.sort((a,b)=>b.price-a.price);
+ $('found').textContent=(F.fav?'Избранное: ':'Найдено моделей: ')+L.length;const fc=$('fcnt');if(fc)fc.textContent=L.length+' моделей';
+ $('grid').innerHTML=L.length?L.map(m=>`<div class="card prod" onclick="openP('${m.id}')"><div class="im">${m.tag?`<span class="badge">${m.tag}</span>`:''}<div class="acts"><button class="${fav.has(m.id)?'on':''}" title="В избранное" aria-label="В избранное" onclick="event.stopPropagation();favT('${m.id}')">♡</button><button class="${cmp.has(m.id)?'on':''}" title="Сравнить" aria-label="Сравнить" onclick="event.stopPropagation();cmpT('${m.id}')">⇄</button></div>${door(m.col,m.st,m.glass,104,214)}</div>
+  <div class="tx"><h3>${m.name}</h3><div class="meta">${m.coll}, ${m.glass?'со стеклом':'глухая'} · ${m.cov.join(', ')}${m.stock?' · в наличии':''}</div><div class="from">Полотно от</div><div class="pr">${fmt(m.price)}</div><div class="kit">${m.cat==='Входные'?'с коробкой и замком':'комплект от '+fmt(kitMin(m))}</div></div></div>`).join(''):'<div class="empty">Ничего не нашлось. <a href="#" onclick="resetF();return false">Сбросить фильтры</a></div>'}
+function kitMin(m){return m.cat==='Входные'?m.price:m.price+KIT.box.n*KIT.box.p+KIT.nal.n*KIT.nal.p}
+function favT(id){fav.has(id)?fav.delete(id):fav.add(id);sync();toast(fav.has(id)?'Добавлено в избранное':'Убрано из избранного')}
+function cmpT(id){if(cmp.has(id))cmp.delete(id);else{if(cmp.size>=3){toast('Сравнить можно до трёх моделей');return}cmp.add(id)}sync()}
+function sync(){$('favN').textContent=fav.size;$('cartN').textContent=cart.reduce((a,c)=>a+c.qty,0);$('cmpbar').style.display=cmp.size?'flex':'none';$('cmpT').textContent='Сравнение: '+cmp.size+' из 3';if(F.fav&&!fav.size)F.fav=false;drawF();render()}
+function showFav(){if(!fav.size){toast('В избранном пока пусто — отмечайте модели ♡ в каталоге');return}resetF(true);F.fav=true;drawF();render();goCat()}
+function showCmp(){const L=MODELS.filter(m=>cmp.has(m.id));const row=(t,f)=>`<tr><td>${t}</td>${L.map(m=>`<td>${f(m)}</td>`).join('')}</tr>`;
+ $('pm').innerHTML=`<button class="x" onclick="closeP()" aria-label="Закрыть">×</button><h2>Сравнение моделей</h2><div style="overflow:auto"><table class="cmpt">${row('',m=>door(m.col,m.st,m.glass,60,124))}${row('Модель',m=>'<b>'+m.name+'</b>')}${row('Коллекция',m=>m.coll)}${row('Тип',m=>m.cat)}${row('Покрытие',m=>m.cov.join(', '))}${row('Остекление',m=>m.glass?'со стеклом':'глухая')}${row('Полотно от',m=>fmt(m.price))}${row('Комплект от',m=>fmt(kitMin(m)))}${row('Наличие',m=>m.stock?'в наличии':'под заказ')}${row('',m=>`<button class="btn" onclick="openP('${m.id}')">Рассчитать</button>`)}</table></div>`;$('ov').classList.add('on');document.body.style.overflow='hidden'}
+// ---------- карточка модели ----------
+let P=null;
+function openP(id){const m=MODELS.find(x=>x.id===id);const cov=m.cov[0];P={m,cov,color:null,mode:'leaf',w:800,h:2000,ow:'',oh:'',wall:'',qty:1,kit:m.cat!=='Входные',fit:new Set(),cs:''};
+ const pal=palette(cov);P.color=pal.free.concat(pal.paid).find(c=>c[1]===m.col)||pal.free[0];drawP();$('ov').classList.add('on');$('ov').scrollTop=0;document.body.style.overflow='hidden'}
+function isPaid(){return palette(P.cov).paid.some(c=>c[0]===P.color[0])}
+function leafSize(){if(P.mode==='leaf')return[P.w,P.h];if(P.mode==='open'){const ow=+P.ow,oh=+P.oh;if(!ow||!oh)return null;const w=[400,500,600,700,800,900,1000].filter(x=>x<=ow-70).pop();const h=oh-40>=2100?2100:oh-40>=2000?2000:null;return w&&h?[w,h]:'bad'}return[800,2000]}
+function calc(){const m=P.m,lines=[];const ent=m.cat==='Входные';let leaf=m.price*(P.cov==='Эмаль'&&m.cov[0]!=='Эмаль'?1.35:1);const ls=ent?[860,2050]:leafSize();const sz=Array.isArray(ls)?ls:[800,2000];
+ if(isPaid())leaf*=1+SURCH[P.cov];if(!ent){leaf*=1+(WSUR[sz[0]]||0);if(sz[1]===2100)leaf*=1.1}leaf=Math.round(leaf/10)*10;
+ lines.push({t:`${ent?'Дверь':'Полотно'} ${m.name}, ${P.color[0]}, ${sz[0]}×${sz[1]} мм`,s:`1 шт × ${fmt(leaf)}`,v:leaf});
+ if(ent){lines.push({g:'Комплектация',t:'Коробка, замки и уплотнитель — в цене двери',v:0,dash:1})}
+ else if(P.kit){const k=P.cov==='Эмаль'?1.3:1;const bp=Math.round(KIT.box.p*k/10)*10,np=Math.round(KIT.nal.p*k/10)*10;
+  lines.push({g:'Коробка',t:KIT.box.name,s:`${KIT.box.n} шт × ${fmt(bp)}`,v:KIT.box.n*bp});lines.push({g:'Наличники с двух сторон',t:KIT.nal.name,s:`${KIT.nal.n} шт × ${fmt(np)}`,v:KIT.nal.n*np});
+  const wt=+P.wall;if(!wt)lines.push({g:'Доборы',t:'Толщина стены не указана — нужны ли доборы, определит замер',v:null});
+  else if(wt<=75)lines.push({g:'Доборы',t:`Стена ${wt} мм — доборы не нужны`,v:0});
+  else{const need=wt-75,d=KIT.dob.find(x=>need<=x[0]);if(d){const dp=Math.round(d[1]*k/10)*10;lines.push({g:'Доборы',t:`Добор ${d[0]} мм · стена ${wt} мм`,s:`3 шт × ${fmt(dp)}`,v:3*dp})}else lines.push({g:'Доборы',t:`Стена ${wt} мм — нестандартные доборы`,v:null})}}
+ if(!ent){const fit=KIT.fit.filter(f=>P.fit.has(f[0]));lines.push(fit.length?{g:'Фурнитура',t:fit.map(f=>f[1]).join(', '),v:fit.reduce((a,f)=>a+f[2],0)}:{g:'Фурнитура',t:'не выбрана — выберите выше',v:0,dash:1})}
+ const one=lines.reduce((a,l)=>a+(l.v||0),0);return{lines,leaf,one,tot:one*P.qty,unk:lines.filter(l=>l.v===null).length,sz:ls}}
+function colorsHTML(){const p=palette(P.cov),s=P.cs.toLowerCase(),f=a=>a.filter(c=>c[0].toLowerCase().includes(s));const pl=c=>`<span class="pill ${P.color[0]===c[0]?'on':''}" onclick="pickColor('${c[0]}')"><i style="background:${c[1]}"></i>${c[0]}</span>`;
+ const a=f(p.paid),b=f(p.free);return (b.length?`<div class="grp">Без доплаты</div>${b.map(pl).join('')}`:'')+(a.length?`<div class="grp">С доплатой за цвет +${Math.round(SURCH[P.cov]*100)}%</div>${a.map(pl).join('')}`:'')||'<div class="hint">Такого цвета нет в прайсе — менеджер подберёт похожий.</div>'}
+function pickColor(n){const p=palette(P.cov);P.color=p.free.concat(p.paid).find(c=>c[0]===n);drawP()}
+function drawP(){const m=P.m,ent=m.cat==='Входные';const cs=$('colorsBox')?$('colorsBox').scrollTop:0;const pmY=$('ov').scrollTop;
+ const sizeBlk=P.mode==='leaf'?`<div class="chips" style="margin-top:10px">${WIDTHS.map(w=>`<span class="pill ${P.w===w?'on':''}" onclick="P.w=${w};drawP()">${w}</span>`).join('')}<span class="pill ${P.h===2100?'on':''}" onclick="P.h=P.h===2100?2000:2100;drawP()">высота 2100</span></div><div class="hint">Полотно ${P.w}×${P.h} мм${WSUR[P.w]?` · доплата за ширину +${WSUR[P.w]*100}%`:''}${P.h===2100?' · за высоту +10%':''}</div>`
+ :P.mode==='open'?`<div class="two" style="margin-top:10px"><div><div class="lbl">Ширина проёма, мм</div><input type="number" value="${P.ow}" placeholder="например, 870" oninput="P.ow=this.value;upd()"></div><div><div class="lbl">Высота проёма, мм</div><input type="number" value="${P.oh}" placeholder="например, 2050" oninput="P.oh=this.value;upd()"></div></div><div class="hint" id="openHint"></div>`
+ :`<div class="hint" style="margin-top:10px">Посчитаем по самому частому размеру 800×2000 мм. Точный размер определит замерщик — <a href="#contacts" onclick="closeP()">записаться на бесплатный замер</a>.</div>`;
+ const covs=ent?m.cov:['ПВХ','Эмаль'];
+ $('pm').innerHTML=`<button class="x" onclick="closeP()" aria-label="Закрыть">×</button><div class="crumbs">Главная / Каталог / ${m.cat} / ${m.name}</div>
+ <div class="pgrid"><div><div class="pimg">${door(P.color[1],m.st,m.glass,170,350)}</div><p class="note">Цвет на рисунке условный. На сайте здесь фото модели из каталога фабрики; цвет можно посмотреть на образцах в салоне.</p></div>
+ <div><div class="ptitle"><small>Коллекция «${m.coll}»</small><h2>${m.name}</h2><div class="chips"><span>${m.glass?'со стеклом':'глухая'}</span><span>${m.cat}</span><span>${m.cov.join(', ')}</span><span>${m.stock?'в наличии':'под заказ 7–14 дней'}</span></div></div>
+ <div class="pfrom">${ent?'Дверь':'Полотно'} от<b>${fmt(m.price)}</b></div>
+ <div class="card cfg">
+  <div class="blk"><h4>Покрытие и цвет</h4><div class="chips">${covs.map(cv=>`<span class="pill ${P.cov===cv?'on':''}" onclick="setCov('${cv}')">${cv} <small>${palette(cv).free.length+palette(cv).paid.length}</small></span>`).join('')}</div>
+   <div class="lbl">Цвет · выбран: ${P.color[0]}${isPaid()?` · доплата +${Math.round(SURCH[P.cov]*100)}%`:''}</div><input class="csearch" placeholder="Найти цвет, например: белый, дуб, RAL" value="${P.cs}" oninput="P.cs=this.value;$('colorsBox').innerHTML=colorsHTML()"><div class="colors" id="colorsBox">${colorsHTML()}</div></div>
+  ${ent?'':`<div class="blk"><h4>Размер</h4><div class="seg">${[['leaf','Знаю размер полотна'],['open','Знаю проём'],['none','Не знаю размеры']].map(([k,t])=>`<button class="${P.mode===k?'on':''}" onclick="P.mode='${k}';drawP()">${t}</button>`).join('')}</div>${sizeBlk}</div>
+  <div class="blk"><h4>Комплектация</h4><label class="chk"><input type="checkbox" ${P.kit?'checked':''} onchange="P.kit=this.checked;drawP()"> Считать с коробкой, наличниками с двух сторон и доборами</label>
+   <div class="two" style="margin-top:8px"><div><div class="lbl">Толщина стены, мм</div><input type="number" value="${P.wall}" placeholder="например, 120" oninput="P.wall=this.value;upd()"></div><div><div class="lbl">Сколько таких дверей</div><input type="number" min="1" value="${P.qty}" oninput="P.qty=Math.max(1,+this.value||1);upd()"></div></div><div class="hint">Толщина нужна для доборов. Не знаете — оставьте пустым.</div></div>
+  <div class="blk"><h4>Фурнитура</h4><p class="hint" style="margin:0 0 8px">Обычно на дверь нужны ручка, защёлка и 2 петли. Совместимость проверит менеджер.</p><div class="chips">${KIT.fit.map(f=>`<span class="pill ${P.fit.has(f[0])?'on':''}" onclick="P.fit.has('${f[0]}')?P.fit.delete('${f[0]}'):P.fit.add('${f[0]}');drawP()">${P.fit.has(f[0])?'✓':'+'} ${f[1]} · ${fmt(f[2])}</span>`).join('')}</div></div>`}
+  <div id="calcBox"></div>
+  <div class="pbtns"><button class="btn" onclick="addCart()">Добавить в корзину</button><button class="btn ghost" onclick="closeP();location.hash='contacts'">Нужна помощь с выбором</button></div>
+ </div>
+ <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><button class="pill" onclick="favT('${m.id}');drawP()">${fav.has(m.id)?'♥ В избранном':'♡ В избранное'}</button><button class="pill" onclick="cmpT('${m.id}');drawP()">${cmp.has(m.id)?'✓ В сравнении':'⇄ Сравнить'}</button></div>
+ </div></div>
+ <div class="mstick"><div><small>Комплект${P.qty>1?' × '+P.qty:''}</small><b id="stickP"></b></div><button class="btn" onclick="addCart()">В корзину</button></div>`;
+ $('colorsBox').scrollTop=cs;$('ov').scrollTop=pmY;upd()}
+function setCov(cv){P.cov=cv;P.color=palette(cv).free[0];P.cs='';drawP()}
+function upd(){const c=calc();const h=$('openHint');
+ if(h){h.className='hint';if(c.sz===null)h.textContent='Введите ширину и высоту проёма — подберём размер полотна.';else if(c.sz==='bad'){h.textContent='Нестандартный проём — размер подберёт замерщик, посчитали по 800×2000.';h.className='hint warn'}else{h.textContent=`Подходит полотно ${c.sz[0]}×${c.sz[1]} мм (зазор под коробку ~70 мм). Окончательно — после замера.`;h.className='hint ok'}}
+ $('calcBox').innerHTML=`<div class="sums"><div><small>${P.m.cat==='Входные'?'Дверь':'Полотно'}, за 1 шт.</small><b>${fmt(c.leaf)}</b><em>с доплатами за цвет и размер</em></div><div class="hl"><small>Выбранный комплект${P.qty>1?' × '+P.qty:''}</small><b>${fmt(c.tot)}</b><em>${c.unk?'без позиций «уточнит менеджер»':'все позиции посчитаны'}</em></div></div>
+ <div class="est card" style="padding:4px 14px 12px;background:#fff">${c.lines.map(l=>`<div class="ln"><span>${l.g?`<small>${l.g}</small>`:''}${l.t}${l.s?`<small style="color:var(--br2)">${l.s}</small>`:''}</span>${l.v===null?'<span class="tag">уточнит менеджер</span>':`<b style="white-space:nowrap">${l.dash?'—':fmt(l.v)}</b>`}</div>`).join('')}
+ <div class="tot"><span>Стоимость рассчитанных позиций${P.qty>1?`, ${P.qty} шт`:''}</span><b>${fmt(c.tot)}</b></div>${c.unk?`<div class="hint warn" style="text-align:right">${c.unk} позиция без цены — уточнит менеджер, в сумму не входит</div>`:''}</div>`;
+ const sp=$('stickP');if(sp)sp.textContent=fmt(c.tot)}
+function closeP(){$('ov').classList.remove('on');document.body.style.overflow=''}
+// ---------- корзина ----------
+function addCart(){const c=calc();cart.push({name:P.m.name,desc:`${P.cov}, ${P.color[0]}${Array.isArray(c.sz)?`, ${c.sz[0]}×${c.sz[1]}`:''}${P.kit&&P.m.cat!=='Входные'?', с комплектом':''}`,qty:P.qty,sum:c.tot,unk:c.unk});sync();toast('Добавлено в корзину: '+P.m.name)}
+function openCart(){drawCart();$('cart').classList.add('on');$('shade').classList.add('on')}
+function drawCart(){const doors=cart.reduce((a,c)=>a+c.qty,0);
+ $('cartB').innerHTML=cart.length?cart.map((c,i)=>`<div class="citem"><span><b>${c.name}</b> × ${c.qty}<small>${c.desc}</small>${c.unk?'<small style="color:var(--warn)">доборы уточнит менеджер</small>':''}</span><span style="white-space:nowrap">${fmt(c.sum)} <button onclick="cart.splice(${i},1);sync();drawCart()" aria-label="Удалить">×</button></span></div>`).join('')+
+ `<div style="margin-top:16px"><div class="lbl">Услуги — отдельно от товаров</div><label class="chk"><input type="checkbox" id="svM" onchange="drawCartT()"> Монтаж, ${doors} × 4 500 ₽</label><label class="chk" style="margin-top:6px"><input type="checkbox" id="svD" onchange="drawCartT()"> Доставка по городу, 1 500 ₽</label></div>`
+ :'<p class="hint">Корзина пуста. Откройте модель в каталоге, соберите комплект и добавьте сюда — посчитаем всю квартиру.</p>';
+ $('cartF').innerHTML=cart.length?`<div id="cartT"></div><div class="form"><input placeholder="Имя"><input placeholder="Телефон" inputmode="tel"><label class="agree"><input type="checkbox" id="ca"> Согласен на обработку персональных данных</label><button class="btn" onclick="if(!$('ca').checked){toast('Отметьте согласие на обработку данных');return}toast('Демо: расчёт отправлен менеджеру — перезвоним в течение 15 минут');closeAll()">Отправить расчёт менеджеру</button></div>`:'';if(cart.length)drawCartT()}
+function drawCartT(){const goods=cart.reduce((a,c)=>a+c.sum,0),doors=cart.reduce((a,c)=>a+c.qty,0);const sv=($('svM').checked?doors*4500:0)+($('svD').checked?1500:0);
+ $('cartT').innerHTML=`<div class="est"><div class="ln"><span>Товары</span><b>${fmt(goods)}</b></div><div class="ln"><span>Услуги</span><b>${fmt(sv)}</b></div><div class="tot"><span>Итого, предварительно</span><b>${fmt(goods+sv)}</b></div></div><p class="hint" style="margin-bottom:10px">Окончательную сумму менеджер назовёт после замера.</p>`}
+function closeAll(){$('cart').classList.remove('on');openF(false);$('shade').classList.remove('on')}
+function sendForm(){if(!$('fn').value||!$('fp').value){toast('Заполните имя и телефон');return}if(!$('fa').checked){toast('Отметьте согласие на обработку данных');return}toast('Демо: заявка на замер принята — перезвоним в течение 15 минут')}
+// ---------- схема комплекта ----------
+const PARTS=[['leaf','Полотно','Сама дверь — то, что открывается. Цена зависит от покрытия, цвета, стекла и размера.'],['box','Коробка','Рама в проёме, на которой висит полотно. На дверь нужно 2,5 стойки — по прайсу берём 3.'],['nal','Наличники','Закрывают щель между коробкой и стеной. С двух сторон — 5 планок.'],['dob','Доборы','Нужны, если стена толще коробки. Ширину считаем по толщине стены, её проверяет замерщик.']];
+function part(k){$('parts').innerHTML=PARTS.map(p=>`<span class="pill ${p[0]===k?'on':''}" onclick="part('${p[0]}')">${p[1]}</span>`).join('');$('ptext').textContent=PARTS.find(p=>p[0]===k)[2];
+ document.querySelectorAll('svg .part').forEach(e=>e.style.opacity=e.dataset.p===k?1:.3)}part('leaf');
+(function(){const m=MODELS[0],bp=1260,np=850,dp=1290;const L=[['Полотно',`${m.name}, ПВХ «белый», 800×2000 мм`,m.price],['Коробка · 3 стойки','',3*bp],['Наличники с двух сторон · 5 планок','',5*np],['Доборы · 3 шт., стена 150 мм','',3*dp],['Фурнитура','',null]];
+ $('example').innerHTML=`<div class="hint" style="margin:0">Пример расчёта по прайсу</div><div style="font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:600">${m.name}</div>${L.map(l=>`<div class="ln"><span>${l[0]}${l[1]?`<small>${l[1]}</small>`:''}</span>${l[2]===null?'<span class="tag">отдельно</span>':`<b>${fmt(l[2])}</b>`}</div>`).join('')}
+ <div class="tot"><span>Комплект, предварительно</span><b>${fmt(L.reduce((a,l)=>a+(l[2]||0),0))}</b></div><p class="hint">Замер, доставка, подъём и монтаж считаются отдельно от товаров.</p><button class="btn" style="margin-top:14px" onclick="openP('${m.id}')">Посчитать свой вариант</button>`})();
+// ---------- FAQ ----------
+const FAQ=[['Что входит в цену на карточке модели?','«Полотно от» — цена самой двери в базовом цвете и размере. Полный комплект (коробка, наличники, доборы, фурнитура) считается в карточке ниже.'],['Можно посчитать фурнитуру?','Да: в карточке добавьте ручку, защёлку и петли — сумма добавится к двери. Совместимость проверит менеджер.'],['Я не знаю размеры проёма. Что делать?','Выберите «Знаю проём» и введите размеры — подскажем полотно. Или «Не знаю размеры» и запишитесь на бесплатный замер.'],['Почему в расчёте есть строки «уточнит менеджер»?','Эти позиции нельзя посчитать точно без замера (например, доборы при неизвестной толщине стены). Мы не ставим их в ноль, чтобы итог не вводил в заблуждение.'],['Сколько стоят доставка и монтаж?','Смотрите тарифы в блоке «Доставка и монтаж». В корзине услуги можно добавить отдельно от товаров.'],['Какие сроки изготовления?','Модели в наличии — 1–2 дня. Под заказ — 7–14 дней в зависимости от фабрики и покрытия.'],['Можно посмотреть двери вживую?','Да, в салоне. Или менеджер привезёт образцы цветов и срезы дверей к вам домой вместе с замерщиком.']];
+$('faq').innerHTML=FAQ.map(f=>`<div class="qa"><button onclick="this.parentNode.classList.toggle('on')">${f[0]}</button><div>${f[1]}</div></div>`).join('');
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeP();closeAll()}});
+drawF();render();sync();
 </script>
 </body>
 </html>
