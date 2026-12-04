@@ -5,4 +5,4 @@
 :HL["/doors-demo/site/_next/static/media/fdbf446d127afa2d-s.p.1xjn85gt7t6qs.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"izbrannoe","h":96,"c":"$Q2"}]]
-0:{"b":"rbeyZ7EavrdCnSDG-9E2O","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"KHaavGfFOCNwH2vOW9dJu","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
