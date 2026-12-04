@@ -1,4 +1,4 @@
-:HL["/doors-demo/site/_next/static/chunks/3y9fyo5f7uuit.css","style"]
+:HL["/doors-demo/site/_next/static/chunks/2h_3zl702ctc1.css","style"]
 :HL["/doors-demo/site/_next/static/media/276a8f4fe816cb6b-s.p.2v2sz4qlut9s1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/doors-demo/site/_next/static/media/6f3ab718e3727c1a-s.p.3huc2loe0ie8a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/doors-demo/site/_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -7,4 +7,4 @@
 3:[["children",{"s":{"n":"podborka","t":"d","k":"mezhkomnatnye-dveri","s":["furnitura","pogonazh"]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"katalog","h":64,"c":"$Q3"}]]
 1:[["children",{"s":"(site)","h":48,"c":"$Q2"}]]
-0:{"b":"3IF2JY8XhH2OM7StaYnH2","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"EpkQ7ndYtx3Bx70BxzQP9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
