@@ -1,7 +1,8 @@
-:HL["/doors-demo/site/_next/static/chunks/2dsre6obcd0ib.css","style"]
+:HL["/doors-demo/site/_next/static/chunks/1w-yet1amjpfg.css","style"]
 :HC["/",""]
+:HL["/doors-demo/site/katalog.json?v=fe5cf51b3c","fetch",{"crossOrigin":"anonymous"}]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"praym-2-pg","s":[]},"h":96,"c":"$Q4"}]]
-2:[["children",{"s":"model","h":64,"c":"$Q3"}]]
-1:[["children",{"s":"(site)","h":48,"c":"$Q2"}]]
-0:{"b":"bJhSWNahHW2XQ3S8gCAMJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+2:[["children",{"s":"model","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"(site)","h":112,"c":"$Q2"}]]
+0:{"b":"4CzLCEQJO1J2NTTJUPjiT","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
