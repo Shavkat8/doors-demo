@@ -1,0 +1,9 @@
+:HL["/doors-demo/site/_next/static/chunks/0xihqk-2geq62.css","style"]
+:HC["/",""]
+:HL["/doors-demo/site/furnitura/29073.webp","image"]
+5:[["children",{"s":"__PAGE__","h":160}]]
+4:[["children",{"s":{"n":"slug","t":"d","k":"petlya-semnaya-113-4-100-70-2-5-cp-left-khrom-levaya","s":[]},"h":96,"c":"$Q5"}]]
+3:[["children",{"s":"furnitura","h":96,"c":"$Q4"}]]
+2:[["children",{"s":"katalog","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"(site)","h":112,"c":"$Q2"}]]
+0:{"b":"eo8pGXI4-3wRrkbXKfigR","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
