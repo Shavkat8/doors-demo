@@ -1,0 +1,51 @@
+1:"$Sreact.fragment"
+2:"/doors-demo/site/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+9:"/doors-demo/site/_next/static/chunks/3nk9htp_6-qt6.js"
+a:"/doors-demo/site/_next/static/chunks/3any30pp3opfc.js"
+b:I[17971,["$9","$a"],"CatalogProvider"]
+c:I[2971,["$9","$a"],"Header"]
+d:"/doors-demo/site/_next/static/chunks/3blixz_xb-fo2.js"
+e:I[86979,["$9","$a","$d"],"default"]
+f:"/doors-demo/site/_next/static/chunks/0alzequu5ai4p.js"
+10:I[22016,["$9","$a","$f"],""]
+11:I[13642,["$9","$a"],"Footer"]
+12:I[13642,["$9","$a"],"MobileBar"]
+13:I[17016,["$9","$a"],"ChatBot"]
+14:I[86402,["$9","$a"],"Analytics"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/doors-demo/site/_next/static/chunks/1_3imcyfhu120.css","style"]
+6:X
+6:C
+7:X
+1c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"wrap brand furn-page","children":[["$","nav",null,{"className":"crumbs","aria-label":"Путь","children":[[["$","span","/",{"children":[["$","$L10",null,{"href":"/","children":"Главная"}]," / "]}],["$","span","/katalog",{"children":[["$","$L10",null,{"href":"/katalog","children":"Каталог"}]," / "]}],["$","span","/katalog/furnitura",{"children":[["$","$L10",null,{"href":"/katalog/furnitura","children":"Фурнитура"}]," / "]}],["$","span","/katalog/furnitura?section=%D0%97%D0%B0%D0%BC%D0%BA%D0%B8",{"children":[["$","$L10",null,{"href":"/katalog/furnitura?section=%D0%97%D0%B0%D0%BC%D0%BA%D0%B8","children":"Замки"}]," / "]}]],"Защёлка магнитная",["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Главная\",\"item\":\"https://xn----dtbfcadpg2b5aber6l.xn--p1ai/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Каталог\",\"item\":\"https://xn----dtbfcadpg2b5aber6l.xn--p1ai/katalog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Фурнитура\",\"item\":\"https://xn----dtbfcadpg2b5aber6l.xn--p1ai/katalog/furnitura\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Замки\",\"item\":\"https://xn----dtbfcadpg2b5aber6l.xn--p1ai/katalog/furnitura?section=%D0%97%D0%B0%D0%BC%D0%BA%D0%B8\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"Защёлка магнитная\"}]}"}}]]}],"$L1d","$L1e","$L1f",false,"$L20"]}],["$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+1a:[["children",{"s":{"n":"slug","t":"d","k":"zaschelka-magnitnaya","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@1b","v":"$6","s":"$7"},"c":"$Q1c"}]]
+18:[["children",{"s":"furnitura","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@19","v":"$6","s":"$7"},"c":"$Q1a"}]]
+16:[["children",{"s":"katalog","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@17","v":"$6","s":"$7"},"c":"$Q18"}]]
+8:[["children",{"s":"(site)","h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/doors-demo/site/_next/static/chunks/1_3imcyfhu120.css","precedence":"next"}],["$","script","script-0",{"src":"/doors-demo/site/_next/static/chunks/3nk9htp_6-qt6.js","async":true}],["$","script","script-1",{"src":"/doors-demo/site/_next/static/chunks/3any30pp3opfc.js","async":true}]],["$","html",null,{"lang":"ru","children":["$","body",null,{"children":["",["$","$Lb",null,{"url":"/doors-demo/site/katalog.json?v=f4d8267fcb","children":[["$","$Lc",null,{}],["$","main",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$e","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/doors-demo/site/_next/static/chunks/3blixz_xb-fo2.js","async":true}]],"template":["$","$L4",null,{}],"notFound":[["$","div",null,{"className":"wrap","style":{"padding":"64px 20px 96px"},"children":[["$","h1",null,{"children":"Такой страницы нет"}],["$","p",null,{"className":"muted","children":"Возможно, дверь сняли с продажи или в адресе ошибка."}],["$","$L10",null,{"href":"/katalog","className":"btn btn-p","children":"Открыть каталог"}]]}],[]]}]}],["$","$L11",null,{}],["$","$L12",null,{}],["$","$L13",null,{}]]}],["$","$L14",null,{}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"HomeGoodsStore\",\"name\":\"Интерьер-Двери\",\"url\":\"https://xn----dtbfcadpg2b5aber6l.xn--p1ai\",\"address\":{\"@type\":\"PostalAddress\",\"addressCountry\":\"RU\",\"addressLocality\":\"Ульяновск\",\"streetAddress\":\"Ульяновский проспект, 24, ТЦ «СтройГрад», бутик 85\"},\"sameAs\":[\"https://vk.ru/club243929823\"]}"}}]]}]}]]}],"p":"$@15","v":null,"s":"$7"},"c":"$Q16"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#74131e"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Защёлка магнитная — купить в Ульяновске — Интерьер-Двери, Ульяновск"}],["$","meta","1",{"name":"description","content":"Защёлка магнитная: 1 100 ₽. Замки. Подберём к двери, привезём и установим."}],["$","meta","2",{"name":"robots","content":"noindex"}],["$","link","3",{"rel":"canonical","href":"https://xn----dtbfcadpg2b5aber6l.xn--p1ai/katalog/furnitura/zaschelka-magnitnaya/"}],["$","meta","4",{"property":"og:title","content":"Защёлка магнитная — купить в Ульяновске"}],["$","meta","5",{"property":"og:description","content":"Защёлка магнитная: 1 100 ₽. Замки. Подберём к двери, привезём и установим."}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"Защёлка магнитная — купить в Ульяновске"}],["$","meta","8",{"name":"twitter:description","content":"Защёлка магнитная: 1 100 ₽. Замки. Подберём к двери, привезём и установим."}],["$","link","9",{"rel":"icon","href":"/doors-demo/site/favicon.ico?favicon.34tfbmxnctgoa.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L29","10",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$7"}},"u":"$@2b","b":"HgLkHoZZ7i7JDQ_ULENBp"}
+2c:I[40616,["$9","$a","$f"],"Buy"]
+2d:I[97367,["$2"],"OutletBoundary"]
+1d:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"Защёлка магнитная\",\"sku\":\"5002\",\"offers\":{\"@type\":\"Offer\",\"price\":1100,\"priceCurrency\":\"RUB\",\"availability\":\"https://schema.org/PreOrder\"}}"}}]
+1e:["$","div",null,{"className":"brand-top","children":[["$","div",null,{"children":["$undefined",["$","h1",null,{"children":"Защёлка магнитная"}],["$","p",null,{"className":"price-big","children":["1 100 ₽",["$","span",null,{"className":"muted","children":" за штуку"}]]}],"$undefined",["$","p",null,{"className":"art","children":["Артикул ","5002"]}],["$","$L2c",null,{"id":"zaschelka-magnitnaya"}],"$undefined"]}],"$undefined"]}]
+1f:["$","section",null,{"className":"sec","children":[["$","div",null,{"className":"sec-h","children":["$","h2",null,{"children":"Характеристики"}]}],["$","dl",null,{"className":"specs-list","children":[["$","div","Тип",{"children":[["$","dt",null,{"children":"Тип"}],["$","dd",null,{"children":"Замок"}]]}]]}]]}]
+20:["$","$L10",null,{"href":"/katalog/furnitura?section=%D0%97%D0%B0%D0%BC%D0%BA%D0%B8","className":"btn btn-o","style":{"marginBottom":48},"children":["Все товары раздела «","Замки","»"]}]
+21:["$","script","script-0",{"src":"/doors-demo/site/_next/static/chunks/0alzequu5ai4p.js","async":true}]
+22:["$","$L2d",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2e"}]}]
+7:300
+2e:null
+2b:true
+7:C
+1b:"$undefined"
+19:"$undefined"
+17:"$undefined"
+15:"$undefined"
+5:"$undefined"
+2a:"$undefined"
+23:"$undefined"

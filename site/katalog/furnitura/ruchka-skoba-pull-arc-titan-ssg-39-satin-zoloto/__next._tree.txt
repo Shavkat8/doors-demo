@@ -1,9 +1,8 @@
-:HL["/doors-demo/site/_next/static/chunks/2xwef9om003rd.css","style"]
+:HL["/doors-demo/site/_next/static/chunks/1_3imcyfhu120.css","style"]
 :HC["/",""]
-:HL["/doors-demo/site/furnitura/48889.webp","image"]
 5:[["children",{"s":"__PAGE__","h":160}]]
 4:[["children",{"s":{"n":"slug","t":"d","k":"ruchka-skoba-pull-arc-titan-ssg-39-satin-zoloto","s":[]},"h":96,"c":"$Q5"}]]
 3:[["children",{"s":"furnitura","h":96,"c":"$Q4"}]]
 2:[["children",{"s":"katalog","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"(site)","h":112,"c":"$Q2"}]]
-0:{"b":"GcOGonZp5fEs9Y9YUbKz9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"HgLkHoZZ7i7JDQ_ULENBp","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
