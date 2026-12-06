@@ -1,8 +1,0 @@
-:HL["/doors-demo/site/_next/static/chunks/0_j04s_dfsxzk.css","style"]
-:HC["/",""]
-5:[["children",{"s":"__PAGE__","h":160}]]
-4:[["children",{"s":{"n":"slug","t":"d","k":"tsilindrovyy-mekhanizm-az200-60-mm-25-10-25-cp-khrom-5-kl","s":[]},"h":96,"c":"$Q5"}]]
-3:[["children",{"s":"furnitura","h":96,"c":"$Q4"}]]
-2:[["children",{"s":"katalog","h":96,"c":"$Q3"}]]
-1:[["children",{"s":"(site)","h":112,"c":"$Q2"}]]
-0:{"b":"O6HohL2ku5Ei78CG-Nu2m","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
